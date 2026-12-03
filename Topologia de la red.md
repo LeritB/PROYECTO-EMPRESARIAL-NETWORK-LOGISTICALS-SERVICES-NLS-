@@ -10,8 +10,7 @@ Comenzamos en PNETLab para definir dónde ubicar los routers y switches y qué e
 
 Elegimos esta estructura porque podemos repetirla a medida que crezca la empresa. Si Santiago amplía su centro de atención, podemos incorporar otro switch de acceso y conectarlo al par de distribución existente, siempre que haya puertos y capacidad disponibles. Así podemos ampliar una sede por etapas y concentrar la inversión donde aumente la demanda.
 
-### 🏢 Modelo físico propuesto
-
+### 🏢 MODELO FISICO
 Con la estructura virtual definida, trasladamos el diseño a un plano en planta. En Santo Domingo ubicamos los equipos de acceso en los edificios A y B. En Santiago y La Romana representamos la distribución de cada sucursal y sus puestos de trabajo. El plano reúne las tres sedes en una misma vista para que se pueda seguir el recorrido desde una computadora hasta el router que conecta su oficina con el proveedor de Internet.
 
 [![Plano físico de NLS en Santo Domingo, Santiago y La Romana](./imagenes/plano%20fisico.png)](./imagenes/plano%20fisico.png)
