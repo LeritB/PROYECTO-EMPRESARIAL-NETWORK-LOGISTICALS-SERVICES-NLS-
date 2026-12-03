@@ -33,3 +33,59 @@ En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresaria
 | 🎧 **Calidad de servicio para voz** | Priorizar las llamadas del centro de atención mediante marcado **DSCP EF** y una cola de prioridad **LLQ**. Documentar la política de **QoS** prevista si el simulador limita su implementación. |
 | 📊 **Monitoreo y respaldo** | Identificar equipos vecinos con **CDP/LLDP**, sincronizar la hora con **NTP**, centralizar eventos con **Syslog**, supervisar los dispositivos con **SNMP** y guardar copias de las configuraciones en **TFTP**. |
 | ⚙️ **Automatización y virtualización** | Crear un script de **Python** o un playbook de **Ansible** para consultar equipos o respaldar sus configuraciones. Proponer cómo alojar los servidores del centro de datos en máquinas virtuales. |
+
+
+## 🖧 INVENTARIO Y ESPECIFICACIONES DE LOS DISPOSITIVOS
+
+La topología de NLS en **PNETLab** cuenta con **26 dispositivos** distribuidos entre el proveedor de Internet y las tres sedes. Incluye **19 equipos IOL** y **7 estaciones VPCS**, una por cada switch de acceso.
+
+La memoria se expresa en **GB por nodo**. El router del ISP y los tres routers de borde WAN tienen **512 GB de RAM cada uno**. Los demás dispositivos tienen **256 GB de RAM cada uno**.
+
+| Tipo de dispositivo | Cantidad | RAM por nodo |
+|:---|---:|---:|
+| Router IOL del proveedor de Internet | 1 | 512 GB |
+| Router IOL de borde WAN | 3 | 512 GB |
+| Router IOL interno de HQ | 2 | 256 GB |
+| Switch IOL multicapa de distribución | 6 | 256 GB |
+| Switch IOL de acceso | 7 | 256 GB |
+| Estación virtual VPCS | 7 | 256 GB |
+| **Total** | **26** | |
+
+
+
+### 🌐 Proveedor de Internet — 1 dispositivo
+
+| Dispositivo | Ubicación y función |
+|:---|:---|
+| `ISP` | Router externo que simula al proveedor de Internet. Tiene un enlace WAN hacia cada router de borde de NLS: `R1_HQ`, `R-SANTIAGO` y `R-ROMANA`. |
+
+### 🏢 Santo Domingo — Sede central HQ · 11 dispositivos
+
+| Ubicación | Dispositivos | Función y conexiones |
+|:---|:---|:---|
+| Edificio central | `R1_HQ` | Router de borde WAN. Conecta HQ con el ISP y con los routers internos `R2_HQ` y `R3_HQ`. |
+| Edificio central | `R2_HQ` y `R3_HQ` | Routers internos. Cada uno tiene enlaces hacia los switches multicapa de los edificios A y B. |
+| Edificio A | `SW-MULTICAPA HQ (1)` | Switch de distribución. Forma un par con el switch multicapa del edificio B. |
+| Edificio A | `SW1-HQ` y `SW2-HQ` | Switches de acceso con enlaces hacia ambos switches de distribución. |
+| Edificio A | `VPC1-HQ` y `VPC2-HQ` | Estaciones conectadas a `SW1-HQ` y `SW2-HQ`, respectivamente. |
+| Edificio B | `SW-MULTICAPA HQ (2)` | Switch de distribución interconectado con `SW-MULTICAPA HQ (1)`. |
+| Edificio B | `SW3-HQ` | Switch de acceso con enlaces hacia ambos switches de distribución. |
+| Edificio B | `VPC3-HQ` | Estación conectada a `SW3-HQ`. |
+
+### 🏬 Santiago — 9 dispositivos
+
+| Dispositivos | Función y conexiones |
+|:---|:---|
+| `R-SANTIAGO` | Router de borde WAN. Conecta la sucursal con el ISP y con los dos switches multicapa locales. |
+| `SW-MULTICAPA SANTIAGO (1)` y `SW-MULTICAPA SANTIAGO (2)` | Par de switches de distribución interconectados. Ambos dan servicio a los tres switches de acceso. |
+| `SW SANTIAGO (1)`, `SW SANTIAGO (2)` y `SW SANTIAGO (3)` | Switches de acceso. Cada uno conecta una estación de trabajo. |
+| `VPC1-STI`, `VPC2-STI` y `VPC3-STI` | Estaciones conectadas a los switches de acceso 1, 2 y 3, respectivamente. |
+
+### 🏬 La Romana — 5 dispositivos
+
+| Dispositivos | Función y conexiones |
+|:---|:---|
+| `R-ROMANA` | Router de borde WAN. Conecta la sucursal con el ISP y con los dos switches multicapa locales. |
+| `SW-MULTICAPA ROMANA (1)` y `SW-MULTICAPA ROMANA (2)` | Par de switches de distribución interconectados. Ambos tienen enlace hacia `SW-ROMANA`. |
+| `SW-ROMANA` | Switch de acceso que conecta la estación de trabajo con la red de la sucursal. |
+| `VPC1-ROM` | Estación conectada a `SW-ROMANA`. |
