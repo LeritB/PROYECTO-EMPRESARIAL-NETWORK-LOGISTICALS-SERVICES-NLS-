@@ -1,20 +1,13 @@
-<div align="center">
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=E9DDCB&height=155&text=Red%20empresarial%20multisede&fontSize=40&fontColor=493428&fontAlignY=42&desc=Santo%20Domingo%20%C2%B7%20Santiago%20%C2%B7%20La%20Romana&descSize=17&descAlignY=70" alt="Red empresarial multisede. Santo Domingo, Santiago y La Romana." />
+  <br>
+  <img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=795B46&height=5" alt="" />
+</p>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7B2FF7,100:00F0FF&height=210&section=header&text=RED%20EMPRESARIAL%20MULTISEDE&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Santo%20Domingo%20%C2%B7%20Santiago%20%C2%B7%20La%20Romana&descSize=18&descAlignY=58" alt="Red empresarial multisede de Santo Domingo, Santiago y La Romana" />
+Somos una empresa dominicana de ventas y servicios con sede principal en Santo Domingo y sucursales en Santiago y La Romana. Nuestra red conecta a los equipos de ventas, atención al cliente y administración de las tres ciudades para que puedan consultar los servicios de la empresa y atender a sus clientes desde cada oficina.
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1400&color=00F0FF&center=true&vCenter=true&width=720&lines=Proyecto+final+ENSA+%7C+TI-203;Tres+sedes+conectadas+en+PNETLab;Redundancia+local+y+WAN+cifrada" alt="Proyecto final ENSA de TI-203 en PNETLab" />
+![Vista superior de los edificios de Santo Domingo y su conexión con las sucursales de Santiago y La Romana](imagenes/red-multisede.png)
 
-  <p>
-    <img src="https://img.shields.io/badge/ITLA-TI--203-00F0FF?style=for-the-badge&labelColor=0D1117" alt="ITLA TI-203" />
-    <img src="https://img.shields.io/badge/Laboratorio-PNETLab-7B2FF7?style=for-the-badge&labelColor=0D1117" alt="Laboratorio PNETLab" />
-    <img src="https://img.shields.io/badge/OSPFv2-Multi%C3%A1rea-39FF14?style=for-the-badge&labelColor=0D1117" alt="OSPFv2 multiárea" />
-    <img src="https://img.shields.io/badge/Gateway-HSRPv2-FF00E5?style=for-the-badge&labelColor=0D1117" alt="Gateway redundante con HSRPv2" />
-    <img src="https://img.shields.io/badge/WAN-GRE%20sobre%20IPsec-00F0FF?style=for-the-badge&labelColor=0D1117" alt="WAN con GRE sobre IPsec" />
-  </p>
+### Cómo se conectan nuestras oficinas
 
-  <p><strong>Equipo 6</strong> · Conmutación y Enrutamiento · Proyecto final</p>
-  <p>Profesor Onel Luis Pelegrino</p>
-
-</div>
-
----
+Santo Domingo reúne los servicios centrales en un campus de dos edificios. En cada sede, los equipos de acceso cuentan con dos caminos hacia la red de distribución. Así, si uno de esos enlaces falla, la oficina conserva una ruta alternativa. Esta misma estructura permite incorporar un nuevo departamento o ampliar el call center en una sede sin rediseñar las otras dos.
