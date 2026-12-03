@@ -18,12 +18,17 @@
 
 En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresarial de **NLS**, que conectará la sede central de Santo Domingo con las sucursales de Santiago y La Romana. La red dará soporte a los departamentos de cada sede, a las llamadas del centro de atención y a los servicios de la empresa. El diseño contempla enlaces redundantes y un crecimiento del **40 % en cinco años**.
 
-[README 2.md](https://github.com/user-attachments/files/35836080/README.2.md)
-[README 3.md](https://github.com/user-attachments/files/35836081/README.3.md)[README 1.5 .md](https://github.com/user-attachments/files/35836084/README.1.5.md)
-[inventario.md](https://github.com/user-attachments/files/35836083/inventario.md)
-[README.md](https://github.com/user-attachments/files/35836082/README.md)
+## 📂 Documentación del proyecto
 
+| Apartado | Contenido |
+|---|---|
+| 🗺️ [Topología de la red](./topologia/) | Diseño en PNETLab, segmentación por áreas y plano físico de las tres sedes. |
+| 📘 [Informe técnico](./informe/) | Direccionamiento, VLAN, redundancia, enrutamiento, seguridad y servicios de red. |
+| 🖧 [Inventario de dispositivos](./informe/inventario.md) | Routers, switches y estaciones virtuales organizados por sede y edificio. |
+| 💰 [Presupuesto general](./cotizacion/) | Equipamiento, instalaciones, mobiliario y costos estimados por partida. |
+| 🖼️ [Imágenes del proyecto](./imagenes/) | Planos de la red e imágenes del equipamiento presupuestado. |
 ## 📚 ESPECIFICACIONES Y DOCUMENTACIÓN POR TEMA
+
 
 En esta sección reunimos la documentación técnica de la red empresarial de NLS. Cada documento desarrolla un aspecto de la topología y explica cómo se aplica en Santo Domingo, Santiago o La Romana. Para seguir el diseño completo, recomendamos comenzar por la arquitectura y el direccionamiento. También puedes ir directamente al tema que quieras consultar.
 
