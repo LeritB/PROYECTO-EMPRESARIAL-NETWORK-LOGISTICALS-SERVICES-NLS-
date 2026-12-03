@@ -38,21 +38,22 @@ En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresaria
 
 Antes de elaborar el presupuesto, diseñamos un primer esquema para decidir cómo conectaríamos la sede central de NLS en Santo Domingo con las sucursales de Santiago y La Romana. Tomamos en cuenta la cantidad de empleados de cada sede, las necesidades de sus departamentos y el crecimiento previsto para los próximos cinco años. También consideramos cómo trabajaría el personal de TI cuando tuviera que atender una falla o incorporar un nuevo departamento.
 
-### 🖧 TOPOLOGIA VIRTUAL (PNETLab)
+### 🖧 Topología virtual en PNETLab
 
 Comenzamos en PNETLab para definir dónde ubicar los routers y switches y qué enlaces necesitaría cada sede. Una de las primeras decisiones fue conectar cada switch de acceso a dos switches de distribución. Por ejemplo, si se interrumpe uno de los enlaces que da servicio al edificio A de Santo Domingo, queda un segundo camino para que sus usuarios alcancen el resto de la red una vez que los protocolos de redundancia completen la recuperación.
 
-[![Topología virtual de NLS en PNETLab con los enlaces entre las tres sedes y las conexiones redundantes de cada red local](./imagenes/topologia-pnetlab.png)](./imagenes/topologia-pnetlab.png)
+[![Topología virtual de NLS con la segmentación por áreas, edificios y sedes](./imagenes/topologia-pnetlab.png)](./imagenes/topologia-pnetlab.png)
 
 Elegimos esta estructura porque podemos repetirla a medida que crezca la empresa. Si Santiago amplía su centro de atención, podemos incorporar otro switch de acceso y conectarlo al par de distribución existente, siempre que haya puertos y capacidad disponibles. Así podemos ampliar una sede por etapas y concentrar la inversión donde aumente la demanda.
 
-### 🏢 TOPOLOGIA FISICA
+### 🏢 Modelo físico propuesto
 
-Con la estructura virtual definida, trasladamos el diseño a un plano en planta. En Santo Domingo ubicamos los equipos de acceso en los edificios A y B; en Santiago y La Romana representamos la distribución de cada sucursal y sus puestos de trabajo. El plano reúne las tres sedes en una misma vista para que se pueda seguir el recorrido desde una computadora hasta el router que conecta su oficina con el proveedor de Internet.
+Con la estructura virtual definida, trasladamos el diseño a un plano en planta. En Santo Domingo ubicamos los equipos de acceso en los edificios A y B. En Santiago y La Romana representamos la distribución de cada sucursal y sus puestos de trabajo. El plano reúne las tres sedes en una misma vista para que se pueda seguir el recorrido desde una computadora hasta el router que conecta su oficina con el proveedor de Internet.
 
-[![Plano en planta de Santo Domingo, Santiago y La Romana con los equipos de acceso, distribución y conexión WAN](./imagenes/plano-fisico-nls.png)](./imagenes/plano-fisico-nls.png)
+[![Plano físico de NLS en Santo Domingo, Santiago y La Romana](./imagenes/plano%20fisico.png)](./imagenes/plano%20fisico.png)
 
-La vista de PNETLab conserva el detalle de los enlaces redundantes. El plano físico simplifica ese cableado para mostrar dónde se ubicaría cada equipo. Con ambas vistas definimos el modelo que usamos como base para el inventario y el presupuesto de NLS.
+La vista de PNETLab conserva la segmentación por áreas y el detalle de los enlaces redundantes. El plano físico simplifica el cableado para mostrar dónde se ubicaría cada equipo. Con ambas vistas definimos el modelo que usamos como base para el inventario y el presupuesto de NLS.
+
 
 ## 🖧 INVENTARIO Y ESPECIFICACIONES DE LOS DISPOSITIVOS
 
