@@ -18,7 +18,7 @@
 
 En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresarial de **NLS**, que conectará la sede central de Santo Domingo con las sucursales de Santiago y La Romana. La red dará soporte a los departamentos de cada sede, a las llamadas del centro de atención y a los servicios de la empresa. El diseño contempla enlaces redundantes y un crecimiento del **40 % en cinco años**.
 
-## 📂 Documentación del proyecto
+## 📂DOCUMENTACION DEL PROYECTO
 
 | Apartado | Contenido |
 |---|---|
@@ -26,7 +26,7 @@ En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresaria
 | 📘 [Informe técnico](./informe/) | Direccionamiento, VLAN, redundancia, enrutamiento, seguridad y servicios de red. |
 | 🖧 [Inventario](./Inventario.md) | Dispositivos por sede y edificio, con su función y memoria asignada. |
 | 💰 [Presupuesto General](./Presupuesto%20General.md) | Costos de equipos, mobiliario, instalaciones e implementación. |
-| 🖼️ [Imágenes del proyecto](./imagenes/) | Planos de la red e imágenes del equipamiento presupuestado. |
+| 🖼️ [IMAGENES DEL PROYECTO](./imagenes/) | Planos de la red e imágenes del equipamiento presupuestado. |
 ## 📚 ESPECIFICACIONES Y DOCUMENTACIÓN POR TEMA
 
 
