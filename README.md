@@ -2,6 +2,18 @@
 
 <p align="center"><strong>Proyecto final de Conmutación y Enrutamiento</strong> · TI-203</p>
 
+
+## INTEGRANTES DEL GRUPO
+
+| Integrante | Matrícula |
+|:---|:---|
+| ![](https://api.iconify.design/mdi/account.svg?color=%23C99A73&width=20) Andrés Suriel Cuello | 2025-1597 |
+| ![](https://api.iconify.design/mdi/account.svg?color=%23A86A50&width=20) Denzel Morla Rivas | 2025-1… |
+| ![](https://api.iconify.design/mdi/account.svg?color=%23E2CBA8&width=20) Marcos Antonio Martínez | 2025-0855 |
+| ![](https://api.iconify.design/mdi/account.svg?color=%23B89755&width=20) Jassiel Sánchez | 2025-2164 |
+| ![](https://api.iconify.design/mdi/account.svg?color=%238F7365&width=20) Ricardo Emil Del Orbe | 2025-… |
+| ![](https://api.iconify.design/mdi/account.svg?color=%23D9AAA0&width=20) Lindsey Perdomo | 2025-0690 |
+
 ## DESCRIPCIÓN GENERAL
 
 En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresarial de **NLS**, que conectará la sede central de Santo Domingo con las sucursales de Santiago y La Romana. La red dará soporte a los departamentos de cada sede, a las llamadas del centro de atención y a los servicios de la empresa. El diseño contempla enlaces redundantes y un crecimiento del **40 % en cinco años**.
