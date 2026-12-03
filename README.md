@@ -24,8 +24,8 @@ En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresaria
 |---|---|
 | 🗺️ [Topología de la red](./Topologia%20de%20la%20red.md) | Diseño en PNETLab, segmentación por áreas y plano físico de las tres sedes. |
 | 📘 [Informe técnico](./informe/) | Direccionamiento, VLAN, redundancia, enrutamiento, seguridad y servicios de red. |
-| 🖧 [Inventario de dispositivos](./informe/inventario.md) | Routers, switches y estaciones virtuales organizados por sede y edificio. |
-| 💰 [Presupuesto general](./cotizacion/) | Equipamiento, instalaciones, mobiliario y costos estimados por partida. |
+| 🖧 [Inventario](./Inventario.md) | Dispositivos por sede y edificio, con su función y memoria asignada. |
+| 💰 [Presupuesto General](./Presupuesto%20General.md) | Costos de equipos, mobiliario, instalaciones e implementación. |
 | 🖼️ [Imágenes del proyecto](./imagenes/) | Planos de la red e imágenes del equipamiento presupuestado. |
 ## 📚 ESPECIFICACIONES Y DOCUMENTACIÓN POR TEMA
 
