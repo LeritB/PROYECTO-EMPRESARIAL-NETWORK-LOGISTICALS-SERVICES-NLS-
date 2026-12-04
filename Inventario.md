@@ -14,6 +14,9 @@ La memoria se expresa en **GB por nodo**. El router del ISP y los tres routers d
 | Estación virtual VPCS | 7 | 256 GB |
 | **Total** | **26** | |
 
+| Dispositivo | Tipo y función | RAM |
+| --- | --- | ---: |
+| `ISP` | Router IOL del proveedor. Conecta los routers de borde de Santo Domingo, Santiago y La Romana. | 512 GB |
 
 ### 🏢 Santo Domingo · Sede central HQ — 11 dispositivos
 
