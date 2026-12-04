@@ -244,14 +244,4 @@ R-SANTIAGO y R-ROMANA enlazan sus áreas con el área 0 y actúan como ABR. Conf
 
 Las ACL de acceso VTY admiten TI y Gestión. En HQ son 172.16.28.0/24 y 172.16.29.64/26. En Santiago son 172.16.46.0/24 y 172.16.47.0/27. En La Romana son 172.16.65.128/27 y 172.16.65.160/28. Usar SSHv2, RADIUS 172.16.29.42 y usuario local de respaldo. El destino previsto de Syslog, NTP y TFTP es 172.16.29.15.
 
-### Pruebas que deben registrarse en PNETLab
-
-| Prueba | Resultado esperado |
-| --- | --- |
-| DHCP y VLAN | Comprobar la IP, máscara, gateway y DNS 172.16.29.38 en cada VPC de La Romana. Desde HQ, verificar una concesión por relay al servidor 172.16.29.34. |
-| Centro de datos | Desde cada servidor, hacer ping a su gateway. Desde TI de una sucursal, consultar el DNS 172.16.29.38. Verificar RADIUS desde un equipo autorizado y las rutas a los tres /30. |
-| HSRP y VPN | Al interrumpir el gateway activo, verificar la misma IP virtual en el otro multicapa. Generar tráfico entre sedes y comprobar vecinos OSPF y contadores IPsec. |
-| Internet y web | Hacer ping y traceroute entre sedes, hacia sus servidores y a 8.8.8.8. Verificar PAT. Con la VM web activa, abrir 132.0.0.3 desde la red del ISP. |
-| Acceso y respaldo | Probar SSH desde TI y desde una VLAN de usuarios. Registrar el acceso autorizado y el rechazo. Con TFTP activo, verificar el respaldo en 172.16.29.15. |
-
 *El plan contiene 34 subredes sin solapamientos (18 de VLAN, 8 de tránsito, 3 de servidores, 2 de túneles y 3 WAN públicas). Los pools admiten el 40 % de crecimiento y excluyen los gateways. Las pruebas de conectividad se realizarán en PNETLab.*
