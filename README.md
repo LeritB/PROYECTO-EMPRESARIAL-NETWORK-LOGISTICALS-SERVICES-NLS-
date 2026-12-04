@@ -23,11 +23,11 @@ En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresaria
 | Apartado | Contenido |
 |---|---|
 | 🗺️ [TOPOLOGIA DE LA RED](./Topologia%20de%20la%20red.md) | Diseño en PNETLab, segmentación por áreas y plano físico de las tres sedes. |
-| 📘 [INFORME TECNICO](./informe/) | Direccionamiento, VLAN, redundancia, enrutamiento, seguridad y servicios de red. |
 | 🖧 [INVENTARIO](./Inventario.md) | Dispositivos por sede y edificio, con su función y memoria asignada. |
 | 💰 [PRESUPUESTO GENERAL](./Presupuesto%20General.md) | Costos de equipos, mobiliario, instalaciones e implementación. |
 | 🖼️ [IMAGENES DEL PROYECTO](./imagenes/) | Planos de la red e imágenes del equipamiento presupuestado. |
-## 📚 ESPECIFICACIONES Y DOCUMENTACIÓN POR TEMA
+
+## 📚 ESPECIFICACIONES PRACTICAS Y DOCUMENTACIÓN POR TEMA
 
 
 En esta sección reunimos la documentación técnica de la red empresarial de NLS. Cada documento desarrolla un aspecto de la topología y explica cómo se aplica en Santo Domingo, Santiago o La Romana. Para seguir el diseño completo, recomendamos comenzar por la arquitectura y el direccionamiento. También puedes ir directamente al tema que quieras consultar.
