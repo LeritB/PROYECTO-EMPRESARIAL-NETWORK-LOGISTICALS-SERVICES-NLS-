@@ -34,7 +34,6 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 
 | N.º | Documento | Qué encontrarás |
 |:---:|---|---|
-| 00 | [ARQUITECTURA DE LA RED](./docs/00-arquitectura.md) | Topología virtual en PNETLab, plano físico de las tres sedes y motivos por los que elegimos este diseño. |
 | 01 | [DIRECCIONAMIENTO IPv4 y VLSM](./docs/01-direccionamiento.md) | Subredes por sede y departamento, puertas de enlace, enlaces punto a punto y cálculo del 40 % de crecimiento. |
 | 02 | [VLAN y ENLACES TRONCALES](./docs/02-vlan-y-troncales.md) | Tabla de VLAN, asignación de puertos de acceso, VLAN de gestión y VLAN permitidas en cada troncal 802.1Q. |
 | 03 | [ETHERCHANNEL Y RAPID PVST+](./docs/03-etherchannel-y-stp.md) | Enlaces agrupados con LACP, elección del switch raíz por VLAN y caminos alternativos ante la caída de un enlace. |
