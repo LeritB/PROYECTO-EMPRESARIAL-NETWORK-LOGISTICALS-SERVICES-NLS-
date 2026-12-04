@@ -40,7 +40,7 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 | 04 | [GATEWAYS Y ENRUTAMIENTO ENTRE VLAN](./docs/04-gateways.md) | HSRPv2 en Santo Domingo y Santiago, reparto del rol activo entre switches y subinterfaces del router en La Romana. |
 | 05 | [OSPFv2 MULTIAREA](./docs/05-ospf.md) | Áreas por sede, vecinos OSPF, interfaces pasivas, autenticación y propagación de la ruta por defecto desde HQ. |
 | 06 | [INTERNET Y TRADUCCIÓN DE DIRECCIONES](./docs/06-internet-y-nat.md) | Conexión con el ISP, PAT en cada sede, NAT estática del servidor web y prueba de alcance a `8.8.8.8`. |
-| 07 | [WAN segura entre sedes](./docs/07-wan-y-vpn.md) | Elección de la solución WAN, túneles GRE sobre IPsec desde HQ hacia las sucursales y verificación del tráfico cifrado. |
+| 07 | [WAN SEGURA ENTRE REDES](./docs/07-wan-y-vpn.md) | Elección de la solución WAN, túneles GRE sobre IPsec desde HQ hacia las sucursales y verificación del tráfico cifrado. |
 | 08 | [SEGURIDAD Y CONTROL DE ACCESO](./docs/08-seguridad-y-acl.md) | Matriz de permisos, ACL por origen y destino, acceso administrativo por SSH y RADIUS, y protecciones de capa 2. |
 | 09 | [DHCP y SERVICIOS DE RED](./docs/09-dhcp-y-servicios.md) | Pools, exclusiones y relay DHCP. Ubicación y función de los servicios DNS, web, correo y NFS/RADIUS. |
 | 10 | [VOZ Y CALIDAD DE SERVICIO](./docs/10-voz-y-qos.md) | Tráfico del call center, marcado DSCP EF y política de prioridad para llamadas cuando el enlace está ocupado. |
