@@ -56,3 +56,13 @@ La memoria se expresa en **GB de RAM por nodo**. El router del ISP y los tres ro
 | `SW-MULTICAPA ROMANA (1)` y `SW-MULTICAPA ROMANA (2)` | Switches IOL de distribución. Ambos enlazan el switch de acceso con el router de la sede. | 2 | 256 GB |
 | `SW-ROMANA` | Switch IOL de acceso compartido por las tres estaciones de trabajo de La Romana. | 1 | 256 GB |
 | `VPC1-ROM`, `VPC2-ROM` y `VPC3-ROM` | Estaciones VPCS conectadas al mismo `SW-ROMANA`, cada una en un puerto distinto. | 3 | 256 GB |
+
+## 🖧 DISPOSITIVOS Y SISTEMAS UTILIZADOS
+
+Para construir la topología de NLS utilizamos tres tipos de nodos virtuales: routers para comunicar redes, switches multicapa para conectar y distribuir el tráfico dentro de las sedes y contenedores Docker para representar equipos Linux. Cada tipo de nodo utiliza una imagen distinta.
+
+| Dispositivo | Imagen utilizada | Función en la topología |
+| --- | --- | --- |
+| 🌐 Router virtual | `antigenes3` | Conecta redes IP distintas y decide por dónde enviar cada paquete. En el borde de una sede, permite encaminar el tráfico hacia el proveedor de Internet. |
+| 🔀 Switch multicapa virtual | `L2-ADVENTERPRISE-RAM-2-15-2011` | Agrupa los puertos en VLAN para separar los departamentos y transporta esas VLAN entre switches mediante enlaces troncales. Su uso para enrutar entre VLAN depende de las funciones de capa 3 que admita la imagen. |
+| 🖥️ Contenedor Docker | `Kalinet-Desktop` | Proporciona un entorno Linux de escritorio. Desde él podemos solicitar una dirección IP por DHCP, consultar el DNS y abrir la página web de NLS para comprobar la red desde el punto de vista de un usuario. |
