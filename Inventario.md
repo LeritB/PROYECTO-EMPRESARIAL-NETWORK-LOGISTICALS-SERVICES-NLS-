@@ -61,8 +61,13 @@ La memoria se expresa en **GB de RAM por nodo**. El router del ISP y los tres ro
 
 Para construir la topología de NLS utilizamos tres tipos de nodos virtuales: routers para comunicar redes, switches multicapa para conectar y distribuir el tráfico dentro de las sedes y contenedores Docker para representar equipos Linux. Cada tipo de nodo utiliza una imagen distinta.
 
+## 🖧 DISPOSITIVOS Y SISTEMAS UTILIZADOS
+
+En la topología de NLS distinguimos cuatro funciones. Los routers de borde conectan las sedes con el proveedor, el router ISP representa la red del proveedor, los switches multicapa distribuyen el tráfico dentro de cada sede y los contenedores Docker representan los equipos Linux desde los que probamos la conexión.
+
 | Dispositivo | Imagen utilizada | Función en la topología |
 | --- | --- | --- |
-| 🌐 Router virtual | `antigenes3` | Conecta redes IP distintas y decide por dónde enviar cada paquete. En el borde de una sede, permite encaminar el tráfico hacia el proveedor de Internet. |
-| 🔀 Switch multicapa virtual | `L2-ADVENTERPRISE-RAM-2-15-2011` | Agrupa los puertos en VLAN para separar los departamentos y transporta esas VLAN entre switches mediante enlaces troncales. Su uso para enrutar entre VLAN depende de las funciones de capa 3 que admita la imagen. |
-| 🖥️ Contenedor Docker | `Kalinet-Desktop` | Proporciona un entorno Linux de escritorio. Desde él podemos solicitar una dirección IP por DHCP, consultar el DNS y abrir la página web de NLS para comprobar la red desde el punto de vista de un usuario. |
+| 🌐 Router de sede | `antigenes3` | Encaminamos el tráfico entre redes. En cada sede, el router de borde proporciona la salida hacia el ISP. |
+| ☁️ Router del proveedor de Internet (ISP) | `Antigenese3` | Tiene un enlace WAN hacia cada sede y transporta el tráfico entre sus routers de borde. Su interfaz loopback `8.8.8.8/32` sirve como destino para probar la salida a Internet en el laboratorio. |
+| 🔀 Switch multicapa virtual | `L2-ADVENTERPRISE-RAM-2-15-2011` | Agrupa los puertos por departamento mediante VLAN y transporta esas VLAN entre switches a través de enlaces troncales. |
+| 🖥️ Contenedor Docker | `Kalinet-Desktop` | Representa un equipo Linux de escritorio. Desde él podemos obtener una IP por DHCP, consultar el DNS y abrir la página web de NLS para comprobar la conexión desde el puesto de un empleado. |
