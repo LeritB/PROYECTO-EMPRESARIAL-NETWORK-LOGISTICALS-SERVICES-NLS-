@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/35836133/README.md)
+
 ![NLS · Red empresarial multisede](./imagenes/portada-nls.gif)
 
 <p align="center"><strong>Proyecto final de Conmutación y Enrutamiento</strong> · TI-203</p>
