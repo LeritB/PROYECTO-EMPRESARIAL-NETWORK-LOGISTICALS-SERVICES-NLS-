@@ -53,8 +53,7 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 
 | Carpeta | Contenido |
 |---|---|
-| | [CONFIGS/](https://github.com/LeritB/PROYECTO-EMPRESARIAL-NETWORK-LOGISTICALS-SERVICES-NLS-/tree/main/CONFIGS) | Configuraciones organizadas por sede y dispositivo para reproducir el laboratorio. | 
-| [`configs/`](./configs/) | Configuraciones organizadas por sede y dispositivo para reproducir el laboratorio. |
+| [CONFIGS/](https://github.com/LeritB/PROYECTO-EMPRESARIAL-NETWORK-LOGISTICALS-SERVICES-NLS-/tree/main/CONFIGS) | Configuraciones organizadas por sede y dispositivo para reproducir el laboratorio. | 
 | [`running-configs/`](./running-configs/) | Configuración final de cada router y switch, exportada con `show running-config`. |
 | [`automatizacion/`](./automatizacion/) | Script de Python o playbook de Ansible y ejemplo de su ejecución. |
 | [`capturas/`](./capturas/) | Evidencias organizadas por prueba para localizar la captura correspondiente a cada resultado. |
