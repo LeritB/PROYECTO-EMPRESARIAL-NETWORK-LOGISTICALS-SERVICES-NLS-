@@ -1,14 +1,14 @@
-# Plan de direccionamiento IPv4 con VLSM
+# PLAN DE  DIRECCIONAMIENTO IPv4 con VLSM
 
 El diseño de NLS cubre 3,400 empleados actuales y 4,760 a cinco años. Las VLAN de voz de Santo Domingo y Santiago se dimensionan por separado para 1,960 terminales a cinco años. Una persona del call center ya está incluida en la plantilla aunque use una dirección para datos y otra para voz.
 
-### Bloques asignados al grupo
+### BLOQUES ASIGNADOS AL GRUPO
 
 La imagen indica 172.16.4.0/16 y 132.0.0.0/27. Con máscara 255.255.0.0, la red privada abarca 172.16.0.0–172.16.255.255. El primer bloque asignado es 172.16.4.0/22 para Ventas de HQ. Las dos VLAN de 1,260 terminales empiezan en 172.16.8.0/21 y 172.16.16.0/21. Los límites /21 avanzan de ocho en ocho en el tercer octeto.
 
 El bloque público del laboratorio abarca 132.0.0.0–132.0.0.31. Se divide entre los tres bordes y una reserva. La loopback 8.8.8.8/32 del ISP se mantiene como destino de prueba.
 
-### Bloques privados por sede
+### BLOQUE PRIVADOS POR SEDE
 
 | Sede o uso | Hoy → 5 años | Bloque | Intervalo cubierto |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ El bloque público del laboratorio abarca 132.0.0.0–132.0.0.31. Se divide entr
 
 Se conservan las cantidades de empleados por departamento de la referencia. Designamos 172.16.0.0/22 como reserva de HQ anterior al punto de partida. Para las sedes opcionales se reservan 172.16.96.0/20 (Puerto Plata) y 172.16.112.0/20 (Barahona).
 
-### Cómo se dimensionó cada VLAN
+### COMO SE DIMENSIONO CADA VLAN
 
 En datos y voz aplicamos el 40 % una sola vez y redondeamos hacia arriba. Al resultado sumamos tres direcciones en las VLAN con HSRP (virtual, DSW1 y DSW2) o una en las VLAN de La Romana (router). Elegimos el prefijo más pequeño en el que caben esas direcciones después de descontar red y broadcast.
 
@@ -27,11 +27,11 @@ En las tablas de sede, el gateway es la primera IP útil. La última IP útil y 
 
 *El diseño se basa en el esquema virtual de NLS en PNETLab (Word), la imagen de los bloques del grupo y el plan de referencia TI-203, secciones 4 y 5.*
 
-## Santo Domingo — Sede central
+## SANTO DOMINGO  — SEDE CENTRAL
 
 Bloque 172.16.0.0/19. Las ocho VLAN de HQ pertenecen al área OSPF 0. Los dos switches multicapa de los edificios A y B comparten la puerta de enlace por HSRPv2.
 
-### Cálculo de las subredes
+### CÁLCULO DE LAS SUBREDES
 
 | VLAN y uso | Hoy →<br>5 años | Subred y máscara | Útiles | Última IP útil | Broadcast |
 | --- | --- | --- | ---: | --- | --- |
@@ -44,7 +44,7 @@ Bloque 172.16.0.0/19. Las ocho VLAN de HQ pertenecen al área OSPF 0. Los dos sw
 | 60 Servidores | 6 fijos | 172.16.29.0/27<br>255.255.255.224 | 30 | 172.16.29.30 | 172.16.29.31 |
 | 99 Gestión | Equipos<br>de red | 172.16.29.64/26<br>255.255.255.192 | 62 | 172.16.29.126 | 172.16.29.127 |
 
-### Puertas de enlace y pools DHCP
+### PUERTAS DE ENLACE Y POOLS DHCP
 
 | VLAN | Gateway HSRP | DSW1 | DSW2 | DHCP inicial | DHCP final |
 | ---: | --- | --- | --- | --- | --- |
