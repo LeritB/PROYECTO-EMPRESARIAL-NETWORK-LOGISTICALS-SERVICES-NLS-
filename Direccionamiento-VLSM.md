@@ -1,14 +1,14 @@
-# PLAN DE  DIRECCIONAMIENTO IPv4 con VLSM
+# Plan de direccionamiento IPv4 con VLSM
 
-El diseño de NLS cubre 3,400 empleados actuales y 4,760 a cinco años. Las VLAN de voz de Santo Domingo y Santiago se dimensionan por separado para 1,960 terminales a cinco años. Una persona del call center ya está incluida en la plantilla aunque use una dirección para datos y otra para voz.
+El diseño de NLS cubre 3,400 empleados actuales y 4,760 a cinco años. Las VLAN de voz de Santo Domingo y Santiago reservan capacidad para 1,960 terminales. Los agentes del centro de atención ya están incluidos en la plantilla.
 
-### BLOQUES ASIGNADOS AL GRUPO
+### Bloques asignados al grupo
 
-La imagen indica 172.16.4.0/16 y 132.0.0.0/27. Con máscara 255.255.0.0, la red privada abarca 172.16.0.0–172.16.255.255. El primer bloque asignado es 172.16.4.0/22 para Ventas de HQ. Las dos VLAN de 1,260 terminales empiezan en 172.16.8.0/21 y 172.16.16.0/21. Los límites /21 avanzan de ocho en ocho en el tercer octeto.
+El grupo recibió 172.16.4.0/16 y 132.0.0.0/27. Con máscara 255.255.0.0, la red privada es 172.16.0.0/16. La primera subred en uso comienza en 172.16.4.0/22 (Ventas de HQ). Las dos VLAN de 1,260 terminales empiezan en 172.16.8.0/21 y 172.16.16.0/21, límites válidos de bloques /21.
 
 El bloque público del laboratorio abarca 132.0.0.0–132.0.0.31. Se divide entre los tres bordes y una reserva. La loopback 8.8.8.8/32 del ISP se mantiene como destino de prueba.
 
-### BLOQUE PRIVADOS POR SEDE
+### Bloques privados por sede
 
 | Sede o uso | Hoy → 5 años | Bloque | Intervalo cubierto |
 | --- | --- | --- | --- |
@@ -17,21 +17,21 @@ El bloque público del laboratorio abarca 132.0.0.0–132.0.0.31. Se divide entr
 | La Romana | 200 → 280 | 172.16.64.0/23 | 172.16.64.0 – 172.16.65.255 |
 | Túneles GRE | 2 túneles | 172.16.255.0/29 | 172.16.255.0 – 172.16.255.7 |
 
-Se conservan las cantidades de empleados por departamento de la referencia. Designamos 172.16.0.0/22 como reserva de HQ anterior al punto de partida. Para las sedes opcionales se reservan 172.16.96.0/20 (Puerto Plata) y 172.16.112.0/20 (Barahona).
+La distribución por departamento procede del plan de referencia. Reservamos 172.16.0.0/22 para HQ, 172.16.96.0/20 para Puerto Plata y 172.16.112.0/20 para Barahona.
 
-### COMO SE DIMENSIONO CADA VLAN
+### Cómo se dimensionó cada VLAN
 
 En datos y voz aplicamos el 40 % una sola vez y redondeamos hacia arriba. Al resultado sumamos tres direcciones en las VLAN con HSRP (virtual, DSW1 y DSW2) o una en las VLAN de La Romana (router). Elegimos el prefijo más pequeño en el que caben esas direcciones después de descontar red y broadcast.
 
-En las tablas de sede, el gateway es la primera IP útil. La última IP útil y el broadcast aparecen en columnas separadas. La capacidad útil incluye las IP de infraestructura.
+En el laboratorio hay 31 nodos en total, con 19 equipos de red IOL, nueve estaciones VPCS y tres servidores. Las VPCS representan puestos de prueba. Los servidores DHCP, DNS y AAA/RADIUS se conectan directamente a R1_HQ, cada uno por una subred /30.
 
-*El diseño se basa en el esquema virtual de NLS en PNETLab (Word), la imagen de los bloques del grupo y el plan de referencia TI-203, secciones 4 y 5.*
+*El plan toma como referencia el plano actualizado de NLS en PNETLab, el inventario por sede y los requisitos de TI-203 (secciones 4 y 5).*
 
-## SANTO DOMINGO  — SEDE CENTRAL
+## Santo Domingo — Sede central
 
-Bloque 172.16.0.0/19. Las ocho VLAN de HQ pertenecen al área OSPF 0. Los dos switches multicapa de los edificios A y B comparten la puerta de enlace por HSRPv2.
+En HQ, las ocho VLAN pertenecen al bloque 172.16.0.0/19 y al área OSPF 0. Los dos multicapa comparten el gateway por HSRPv2. La VLAN 60 se reserva para servicios virtuales.
 
-### CÁLCULO DE LAS SUBREDES
+### Cálculo de las subredes
 
 | VLAN y uso | Hoy →<br>5 años | Subred y máscara | Útiles | Última IP útil | Broadcast |
 | --- | --- | --- | ---: | --- | --- |
@@ -41,10 +41,10 @@ Bloque 172.16.0.0/19. Las ocho VLAN de HQ pertenecen al área OSPF 0. Los dos sw
 | 30 Administración | 300 → 420 | 172.16.24.0/23<br>255.255.254.0 | 510 | 172.16.25.254 | 172.16.25.255 |
 | 40 Gerencia y RR. HH. | 200 → 280 | 172.16.26.0/23<br>255.255.254.0 | 510 | 172.16.27.254 | 172.16.27.255 |
 | 50 TI | 100 → 140 | 172.16.28.0/24<br>255.255.255.0 | 254 | 172.16.28.254 | 172.16.28.255 |
-| 60 Servidores | 6 fijos | 172.16.29.0/27<br>255.255.255.224 | 30 | 172.16.29.30 | 172.16.29.31 |
+| 60 Servicios virtuales | 3 IP previstas | 172.16.29.0/27<br>255.255.255.224 | 30 | 172.16.29.30 | 172.16.29.31 |
 | 99 Gestión | Equipos<br>de red | 172.16.29.64/26<br>255.255.255.192 | 62 | 172.16.29.126 | 172.16.29.127 |
 
-### PUERTAS DE ENLACE Y POOLS DHCP
+### Puertas de enlace y pools DHCP
 
 | VLAN | Gateway HSRP | DSW1 | DSW2 | DHCP inicial | DHCP final |
 | ---: | --- | --- | --- | --- | --- |
@@ -59,15 +59,45 @@ Bloque 172.16.0.0/19. Las ocho VLAN de HQ pertenecen al área OSPF 0. Los dos sw
 
 Con HSRPv2 y preempt, DSW1 es el activo y la raíz STP de las VLAN 10, 30, 50, 99. DSW2 cumple ambas funciones para las VLAN 15, 20, 40, 60.
 
-En las SVI de clientes y voz de ambos multicapa, usar ip helper-address 172.16.29.11. Los pools entregan la VIP y el DNS 172.16.29.10.
+En las SVI de datos y voz de ambos multicapa, usar ip helper-address 172.16.29.34. Cada pool entrega el gateway virtual de su VLAN y el DNS 172.16.29.38.
 
-Asignar 172.16.29.68, 172.16.29.69 y 172.16.29.70 a SW1-HQ, SW2-HQ y SW3-HQ, respectivamente, en la VLAN 99.
+En la VLAN 99, SW1-HQ usa 172.16.29.68, SW2-HQ usa 172.16.29.69 y SW3-HQ usa 172.16.29.70. Cada switch de acceso conecta una VPC.
 
-## SANTIAGO
+## Centro de datos de Santo Domingo
+
+El sector «Área 4» del plano contiene tres servidores. Cada cable une un servidor con un puerto enrutado distinto de R1_HQ. Cada enlace recibe una red /30 con dos IP útiles. La primera corresponde al puerto del router y sirve de gateway. La segunda se configura en el servidor con dirección estática.
+
+### Direcciones de los tres enlaces
+
+| Servidor | Subred | Gateway en R1_HQ | IP del servidor | Broadcast |
+| --- | --- | --- | --- | --- |
+| DHCP | 172.16.29.32/30 | 172.16.29.33 | 172.16.29.34 | 172.16.29.35 |
+| DNS | 172.16.29.36/30 | 172.16.29.37 | 172.16.29.38 | 172.16.29.39 |
+| AAA/RADIUS | 172.16.29.40/30 | 172.16.29.41 | 172.16.29.42 | 172.16.29.43 |
+
+Los tres servidores usan la máscara 255.255.255.252. R1_HQ anuncia los tres /30 en el área OSPF 0 mediante interfaces pasivas. Los vecinos OSPF se forman entre equipos de red. En estos tres enlaces el gateway es R1_HQ y su disponibilidad depende de ese router.
+
+### Cambios respecto al plan anterior
+
+| Parámetro | IP anterior | IP actual | Dónde se aplica |
+| --- | --- | --- | --- |
+| Destino del relay DHCP | 172.16.29.11 | 172.16.29.34 | SVI de clientes y voz en los dos multicapa de HQ. |
+| Servidor DNS | 172.16.29.10 | 172.16.29.38 | Opción DNS de los pools de las tres sedes y de los equipos con IP fija. |
+| Servidor RADIUS | 172.16.29.14 | 172.16.29.42 | Clientes AAA y ACL que autorizan la autenticación de los equipos. |
+
+En cada servidor se configura como ruta por defecto el gateway de su propia fila. El servicio DHCP debe aceptar las solicitudes retransmitidas por los multicapa de HQ. Las ACL entre redes deben permitir DHCP, DNS y RADIUS hacia las nuevas IP según corresponda.
+
+### Reserva para cinco años
+
+El bloque 172.16.29.32/27 permite ocho enlaces /30. Los tres primeros cubren el plano actual. Al aplicar el 40 % a tres servidores se obtienen 4,2, que se redondean a cinco. Los dos próximos enlaces serían 172.16.29.44/30 y 172.16.29.48/30, si hay puertos disponibles en R1_HQ.
+
+*El bloque /27 agrupa los enlaces para planificarlos. Cada puerto usa únicamente el /30 de su fila. La VLAN 60 ocupa 172.16.29.0/27 y la VLAN 99 empieza en 172.16.29.64/26.*
+
+## Santiago
 
 Bloque 172.16.32.0/20. Las seis VLAN de Santiago pertenecen al área OSPF 1. R-SANTIAGO une esa área con el área 0 a través de Tunnel0.
 
-### CALCULO DE LAS SUBREDES
+### Cálculo de las subredes
 
 | VLAN y uso | Hoy →<br>5 años | Subred y máscara | Útiles | Última IP útil | Broadcast |
 | --- | --- | --- | ---: | --- | --- |
@@ -78,7 +108,7 @@ Bloque 172.16.32.0/20. Las seis VLAN de Santiago pertenecen al área OSPF 1. R-S
 | 40 TI | 100 → 140 | 172.16.46.0/24<br>255.255.255.0 | 254 | 172.16.46.254 | 172.16.46.255 |
 | 99 Gestión | Equipos<br>de red | 172.16.47.0/27<br>255.255.255.224 | 30 | 172.16.47.30 | 172.16.47.31 |
 
-### PUERTAS DE ENLACE Y POOLS DHCP
+### Puertas de enlace y pools DHCP
 
 | VLAN | Gateway HSRP | DSW1 | DSW2 | DHCP inicial | DHCP final |
 | ---: | --- | --- | --- | --- | --- |
@@ -91,17 +121,17 @@ Bloque 172.16.32.0/20. Las seis VLAN de Santiago pertenecen al área OSPF 1. R-S
 
 Con HSRPv2 y preempt, DSW1 es el activo y la raíz STP de las VLAN 10, 30, 99. DSW2 cumple ambas funciones para las VLAN 15, 20, 40.
 
-DSW1-STI aloja los pools DHCP locales en sus SVI de datos y voz. Ambos multicapa tienen las direcciones físicas de la tabla. Los pools excluyen las tres IP de HSRP e indican la VIP como gateway y 172.16.29.10 como DNS. Concentrar DHCP en DSW1 mantiene una sola autoridad para estas concesiones.
+DSW1-STI entrega DHCP local a las VLAN de datos y voz. Los pools excluyen las tres IP de HSRP, entregan la IP virtual como gateway y 172.16.29.38 como DNS. Si DSW1 queda fuera de servicio, DSW2 puede asumir el gateway. Las nuevas concesiones requieren que el servicio DHCP esté disponible.
 
-Los tres switches de acceso usan 172.16.47.4, 172.16.47.5 y 172.16.47.6 en la VLAN 99. La VIP de gestión es 172.16.47.1.
+Cada uno de los tres switches de acceso conecta una VPC. Para administrar los switches se usan 172.16.47.4, 172.16.47.5 y 172.16.47.6 en la VLAN 99. Su gateway virtual es 172.16.47.1.
 
-En HQ y Santiago, la VLAN 15 aporta una IP por terminal de voz del call center. El marcado DSCP EF y la cola de prioridad LLQ se aplican al tráfico de voz sobre los mismos enlaces WAN.
+La VLAN 15 de HQ y Santiago reserva una IP por terminal de voz. Con un auricular USB, el teléfono por software puede usar la IP de la PC. Para el tráfico de voz en la WAN se prevén marcado DSCP EF y cola de prioridad LLQ.
 
-## LA ROMANA
+## La Romana
 
-Bloque 172.16.64.0/23. Las cuatro VLAN usan subinterfaces 802.1Q de R-ROMANA como gateway. Sus prefijos pertenecen al área OSPF 2 y el túnel hacia HQ al área 0.
+Las cuatro VLAN de La Romana se agrupan en 172.16.64.0/23. R-ROMANA enruta entre VLAN mediante subinterfaces 802.1Q. Sus redes locales pertenecen al área OSPF 2 y el túnel a HQ pertenece al área 0.
 
-### CALCULO DE LAS SUBREDES
+### Cálculo de las subredes
 
 | VLAN y uso | Hoy →<br>5 años | Subred y máscara | Útiles | Última IP útil | Broadcast |
 | --- | --- | --- | ---: | --- | --- |
@@ -110,7 +140,7 @@ Bloque 172.16.64.0/23. Las cuatro VLAN usan subinterfaces 802.1Q de R-ROMANA com
 | 30 TI | 20 → 28 | 172.16.65.128/27<br>255.255.255.224 | 30 | 172.16.65.158 | 172.16.65.159 |
 | 99 Gestión | Equipos<br>de red | 172.16.65.160/28<br>255.255.255.240 | 14 | 172.16.65.174 | 172.16.65.175 |
 
-### SUBINTERFACES Y POOLS LOCALES DE R-ROMANA
+### Subinterfaces y pools locales de R-ROMANA
 
 | VLAN | Subinterfaz propuesta | Gateway | DHCP inicial | DHCP final |
 | ---: | --- | --- | --- | --- |
@@ -119,19 +149,27 @@ Bloque 172.16.64.0/23. Las cuatro VLAN usan subinterfaces 802.1Q de R-ROMANA com
 | 30 | e0/1.30 | 172.16.65.129 | 172.16.65.130 | 172.16.65.158 |
 | 99 | e0/0.99 | 172.16.65.161 | Estática | Estática |
 
-El plano tiene dos enlaces del router hacia los multicapa. Proponemos llevar las VLAN 10 y 99 al router por el troncal hacia DSW1-ROM, y las VLAN 20 y 30 por el troncal hacia DSW2-ROM. El troncal entre los switches transporta las cuatro VLAN. Cada VLAN tiene una única subinterfaz con su gateway.
+Por el troncal hacia DSW1-ROM se asignan las VLAN 10 y 99. Por el de DSW2-ROM se asignan las VLAN 20 y 30. El enlace entre los multicapa transporta las cuatro. Cada VLAN tiene una única subinterfaz de gateway en R-ROMANA.
 
-R-ROMANA entrega DHCP a los clientes locales. En TI, 20 empleados pasan a 28. Un /27 aporta 30 IP útiles. Tras reservar 172.16.65.129 para el router quedan 29 concesiones, de 172.16.65.130 a 172.16.65.158. Así queda una disponible después del crecimiento.
+R-ROMANA entrega DHCP local con DNS 172.16.29.38. En TI, el /27 ofrece 30 IP útiles. Después de reservar el gateway quedan 29 concesiones para 28 equipos proyectados.
 
-La gestión es estática. DSW1-ROM usa 172.16.65.162, DSW2-ROM usa 172.16.65.163 y SW-ROMANA usa 172.16.65.164. Estos switches usan 172.16.65.161 como gateway de gestión. Los enlaces 802.1Q se contabilizan como troncales de capa 2.
+En la VLAN 99 se asignan 172.16.65.162 a DSW1-ROM, 172.16.65.163 a DSW2-ROM y 172.16.65.164 a SW-ROMANA. El gateway de gestión es 172.16.65.161.
 
-Configurar la lista de VLAN permitidas por troncal y aplicar PortFast y BPDU Guard en puertos de usuario. DHCP snooping, DAI y port-security se aplican según el tipo de puerto. Estos controles utilizan las VLAN ya dimensionadas.
+### Tres VPCS en el mismo switch de acceso
+
+| Estación | VLAN de acceso propuesta | Ejemplo por DHCP | Gateway esperado |
+| --- | --- | --- | --- |
+| VPC1-ROM | 10 · Oficina general | 172.16.64.2 | 172.16.64.1 |
+| VPC2-ROM | 20 · Ventas | 172.16.65.2 | 172.16.65.1 |
+| VPC3-ROM | 30 · TI | 172.16.65.130 | 172.16.65.129 |
+
+Los tres puertos de SW-ROMANA se asignan a las VLAN indicadas. La IP concreta depende de la concesión DHCP. Si falla este switch, las tres estaciones pierden acceso.
 
 ## Tránsito interno y túneles entre sedes
 
-En el esquema de PNETLab, R1_HQ llega al par de distribución a través de R2_HQ y R3_HQ. Se asigna un /30 a cada uno de los seis enlaces de HQ. En Santiago, R-SANTIAGO tiene dos enlaces de capa 3, uno hacia cada multicapa. DSW1 y DSW2 identifican a los multicapa (1) y (2) de cada sede.
+R1_HQ llega al par de distribución por R2_HQ y R3_HQ. Los seis enlaces internos de HQ y los dos enlaces de R-SANTIAGO a sus multicapa reciben un /30 por enlace. DSW1 y DSW2 identifican a los switches de distribución (1) y (2) de cada sede.
 
-### ENLACES INTERNOS DE CAPA 3
+### Enlaces internos de capa 3
 
 | Subred /30 | Extremo A | Extremo B | Broadcast | Área |
 | --- | --- | --- | --- | ---: |
@@ -144,18 +182,20 @@ En el esquema de PNETLab, R1_HQ llega al par de distribución a través de R2_HQ
 | 172.16.47.32/30 | R-SANTIAGO<br>172.16.47.33 | DSW1-STI<br>172.16.47.34 | 172.16.47.35 | 1 |
 | 172.16.47.36/30 | R-SANTIAGO<br>172.16.47.37 | DSW2-STI<br>172.16.47.38 | 172.16.47.39 | 1 |
 
-### DIRECCIONES INTERNAS DE LOS TUNELES GRE SOBRE IPSEC
+### Direcciones internas de los túneles GRE sobre IPsec
 
 | Subred /30 | Extremo HQ | Extremo sucursal | Broadcast | Área |
 | --- | --- | --- | --- | ---: |
 | 172.16.255.0/30 | R1_HQ / Tunnel0<br>172.16.255.1 | R-SANTIAGO / Tunnel0<br>172.16.255.2 | 172.16.255.3 | 0 |
 | 172.16.255.4/30 | R1_HQ / Tunnel1<br>172.16.255.5 | R-ROMANA / Tunnel1<br>172.16.255.6 | 172.16.255.7 | 0 |
 
-Todos los /30 de estas tablas usan 255.255.255.252 y ofrecen dos IP útiles. Los túneles usan el área 0 y las IP públicas de los routers como origen y destino exteriores. Sus IP internas se emplean para formar las adyacencias OSPF.
+Cada /30 usa la máscara 255.255.255.252. Las adyacencias OSPF de los túneles se forman con sus IP internas en el área 0. Las IP públicas de los routers son los extremos exteriores. Los tres enlaces directos a servidores se detallan en la sección del centro de datos.
 
-Los EtherChannel entre multicapa y los enlaces de acceso funcionan en capa 2. Configurar VLAN 999 como nativa y VLAN 666 para estacionamiento, ambas sin SVI direccionada. La VLAN 99 de gestión sí tiene direccionamiento.
+Los EtherChannel LACP entre multicapa funcionan en capa 2. En los troncales 802.1Q se especifican las VLAN permitidas. La VLAN 999 es nativa y la 666 es de estacionamiento, ambas sin IP. La VLAN 99 permite administrar los switches y respaldar sus configuraciones por script.
 
-## BORES PUBLICOS Y SERVIDORES
+En puertos de usuario se aplican PortFast, BPDU Guard y port-security. Root Guard protege los enlaces hacia acceso. DHCP snooping y DAI se aplican según la función de cada puerto.
+
+## Bordes públicos y servidores
 
 El ISP termina tres redes distintas dentro de 132.0.0.0/27 (máscara 255.255.255.224). El enlace de HQ usa un /29 para alojar al ISP, al router y a la traducción estática del servidor web. Los otros dos enlaces necesitan dos IP útiles cada uno.
 
@@ -165,32 +205,32 @@ El ISP termina tres redes distintas dentro de 132.0.0.0/27 (máscara 255.255.255
 | R-SANTIAGO | 132.0.0.8/30<br>255.255.255.252 | 132.0.0.9 | 132.0.0.10 | 132.0.0.11 |
 | R-ROMANA | 132.0.0.12/30<br>255.255.255.252 | 132.0.0.13 | 132.0.0.14 | 132.0.0.15 |
 
-En HQ, 132.0.0.3 se reserva para la NAT estática y 132.0.0.4–132.0.0.6 quedan libres. El bloque 132.0.0.16/28 queda íntegro para expansión. La Loopback0 del ISP usa 8.8.8.8/32. Los enlaces públicos quedan fuera de OSPF.
+En HQ se reserva 132.0.0.3 para la NAT estática del web. El intervalo 132.0.0.4–132.0.0.6 y el bloque 132.0.0.16/28 quedan disponibles. La loopback del ISP es 8.8.8.8/32. Los enlaces públicos quedan fuera de OSPF.
 
-###SALIDA  INTERNET Y TRANSPORTE DE LA VPN
+### Salida a Internet y transporte de la VPN
 
-Cada borde usa PAT con su IP WAN. El siguiente salto de su ruta por defecto es la IP del ISP en la misma fila. R1_HQ origina la ruta por defecto en OSPF con default-information originate. Cada sucursal usa su salida local para Internet y mantiene por el ISP el alcance a la IP pública del otro extremo del túnel.
+Cada borde usa PAT con su IP WAN y como siguiente salto la IP del ISP de su fila. R1_HQ anuncia su ruta por defecto mediante default-information originate. Cada sucursal usa su ruta local al ISP para Internet y para alcanzar el extremo público del túnel.
 
-Tunnel0 usa 132.0.0.2 ↔ 132.0.0.10 y Tunnel1 usa 132.0.0.2 ↔ 132.0.0.14. Excluir el tráfico privado entre sedes de la política de PAT para conservar las direcciones internas en la VPN. El enunciado especifica IKE con AES, SHA y grupo DH 14 o el mayor que admita la imagen del laboratorio.
+Tunnel0 usa 132.0.0.2 ↔ 132.0.0.10 y Tunnel1 usa 132.0.0.2 ↔ 132.0.0.14. Se excluye del PAT el tráfico privado entre sedes. Para GRE sobre IPsec se prevé IKE con AES, SHA y grupo DH 14 o el mayor que admita el simulador.
 
-### ASIGNICACIONES ESTATICAS HQ, DE LA VLAN 60
+### Servicios de HQ y direcciones de destino
 
-| Servidor | IPv4 privada | Función |
+| Servicio | IPv4 privada | Función |
 | --- | --- | --- |
-| DNS | 172.16.29.10 | Resolución interna del dominio de la empresa. |
-| DHCP | 172.16.29.11 | Pools de HQ y destino del relay de sus VLAN. |
-| Web | 172.16.29.12 | Servicio publicado mediante NAT estática. |
-| Correo | 172.16.29.13 | Buzones y acceso interno al servicio de correo. |
-| NFS y RADIUS | 172.16.29.14 | Archivos compartidos y autenticación AAA. |
-| Syslog, NTP, SNMP y TFTP | 172.16.29.15 | Registros, hora, gestión y copias de configuración. |
+| DNS | 172.16.29.38 | Nodo directo a R1_HQ. Resuelve empresa.com.do. |
+| DHCP | 172.16.29.34 | Nodo directo a R1_HQ. Atiende el relay de las VLAN de HQ. |
+| AAA/RADIUS | 172.16.29.42 | Nodo directo a R1_HQ. Se propone alojar NFS en este mismo servidor. |
+| Web | 172.16.29.12 | Previsto en la VLAN 60. NAT estática con 132.0.0.3 para www.empresa.com.do. |
+| Correo | 172.16.29.13 | Previsto en la VLAN 60, con un buzón por integrante. |
+| Syslog, NTP, SNMP y TFTP | 172.16.29.15 | Previstos en la VLAN 60 para registros, hora, monitoreo y respaldos. |
 
-El gateway de los seis servidores es 172.16.29.1 y el DNS interno es 172.16.29.10. La publicación web traduce 132.0.0.3 ↔ 172.16.29.12. La VLAN 60 dispone de 27 IP después de reservar las tres de HSRP, suficientes también para nueve servidores si los seis actuales crecen un 40 %.
+Para habilitar los servicios previstos, conectar sus interfaces virtuales a un puerto o grupo de puertos de la VLAN 60. Usan máscara /27 y gateway HSRP 172.16.29.1. El inventario actual cuenta tres servidores. La publicación web se podrá probar cuando la VM responda en 172.16.29.12.
 
-## ENRUTAMIENTO, GESTION Y CONFIRMACION
+## Enrutamiento, gestión y comprobación
 
 ### Áreas y router ID
 
-El Word rotula los sectores del dibujo como AREA 0 a AREA 3. Para las interfaces OSPF se sigue la numeración técnica solicitada, con el núcleo de HQ y túneles en área 0, Santiago en área 1 y La Romana en área 2.
+«Área 1» en los edificios A/B, «Área 3» en La Romana y «Área 4» en el centro de datos identifican sectores del plano. En OSPF, HQ, sus enlaces a servidores y ambos túneles usan el área 0. Santiago usa el área 1 y La Romana el área 2.
 
 | Sede | Equipo y router ID manual |
 | --- | --- |
@@ -198,20 +238,20 @@ El Word rotula los sectores del dibujo como AREA 0 a AREA 3. Para las interfaces
 | Santiago | R-SANTIAGO = 2.2.2.1, DSW1-STI = 2.2.2.2 y DSW2-STI = 2.2.2.3. |
 | La Romana | R-ROMANA = 3.3.3.1. Los switches multicapa de esta sede conmutan las VLAN en capa 2. |
 
-Los router ID son identificadores lógicos. Activar OSPF con autenticación en cada enlace entre vecinos y en los túneles. Anunciar las VLAN internas con interfaces pasivas. R-SANTIAGO y R-ROMANA son ABR. Los bloques de sede permiten resumir en los límites de área correspondientes.
+R-SANTIAGO y R-ROMANA enlazan sus áreas con el área 0 y actúan como ABR. Configurar router ID manual y autenticación entre vecinos. Anunciar las redes de usuarios, gestión y servidores mediante interfaces pasivas.
 
-### USO DE LAS REDES PARA ADMINISTRACION
+### Uso de las redes de administración
 
-Las ACL de acceso VTY admiten las subredes de TI y gestión. En HQ son 172.16.28.0/24 y 172.16.29.64/26. En Santiago son 172.16.46.0/24 y 172.16.47.0/27. En La Romana son 172.16.65.128/27 y 172.16.65.160/28. Aplicar SSHv2 con RADIUS 172.16.29.14 y usuario local de respaldo. El servidor de gestión y TFTP usa 172.16.29.15. El script de consulta o respaldo puede acceder a los switches mediante sus IP de gestión.
+Las ACL de acceso VTY admiten TI y Gestión. En HQ son 172.16.28.0/24 y 172.16.29.64/26. En Santiago son 172.16.46.0/24 y 172.16.47.0/27. En La Romana son 172.16.65.128/27 y 172.16.65.160/28. Usar SSHv2, RADIUS 172.16.29.42 y usuario local de respaldo. El destino previsto de Syslog, NTP y TFTP es 172.16.29.15.
 
-### PRUEBAS QUE PUEDEN PROBAR LOS DE FUERA (CONFIRMAR QUE LA TOPOLOGIA FUNCIONA)
+### Pruebas que deben registrarse en PNETLab
 
 | Prueba | Resultado esperado |
 | --- | --- |
-| Concesión DHCP | Una VPC recibe una IP del pool de su VLAN, su máscara, el gateway de la sede y DNS 172.16.29.10. |
-| HSRP y rutas | Al apagar el switch activo de una VLAN en HQ o Santiago se recupera acceso por la misma VIP. Verificar vecinos OSPF y rutas privadas entre sedes. |
-| VPN entre sedes | Generar tráfico entre una VPC de HQ y otra de la sucursal. Los contadores IPsec del túnel correspondiente aumentan. |
-| Internet y web | Hacer ping y traceroute desde las VLAN hacia otra sede, los servidores y 8.8.8.8. Verificar PAT en el borde local y, desde el ISP, el sitio en 132.0.0.3. |
-| ACL y servicios | Probar SSH desde TI y desde una VLAN de usuarios. Registrar el permiso y la denegación, y comprobar acceso a DNS y a los servidores autorizados. |
+| DHCP y VLAN | Comprobar la IP, máscara, gateway y DNS 172.16.29.38 en cada VPC de La Romana. Desde HQ, verificar una concesión por relay al servidor 172.16.29.34. |
+| Centro de datos | Desde cada servidor, hacer ping a su gateway. Desde TI de una sucursal, consultar el DNS 172.16.29.38. Verificar RADIUS desde un equipo autorizado y las rutas a los tres /30. |
+| HSRP y VPN | Al interrumpir el gateway activo, verificar la misma IP virtual en el otro multicapa. Generar tráfico entre sedes y comprobar vecinos OSPF y contadores IPsec. |
+| Internet y web | Hacer ping y traceroute entre sedes, hacia sus servidores y a 8.8.8.8. Verificar PAT. Con la VM web activa, abrir 132.0.0.3 desde la red del ISP. |
+| Acceso y respaldo | Probar SSH desde TI y desde una VLAN de usuarios. Registrar el acceso autorizado y el rechazo. Con TFTP activo, verificar el respaldo en 172.16.29.15. |
 
-*Las 18 subredes de VLAN con IP, los ocho tránsitos internos, los dos túneles y las tres redes públicas son disjuntos. Los pools admiten los terminales proyectados y excluyen las direcciones fijas. Las pruebas de conectividad corresponden al laboratorio.*
+*El plan contiene 34 subredes sin solapamientos (18 de VLAN, 8 de tránsito, 3 de servidores, 2 de túneles y 3 WAN públicas). Los pools admiten el 40 % de crecimiento y excluyen los gateways. Las pruebas de conectividad se realizarán en PNETLab.*
