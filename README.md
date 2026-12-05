@@ -45,7 +45,6 @@ Ayudar a los comercios y distribuidores de la República Dominicana a coordinar 
 
 Ser un referente en la República Dominicana en seguimiento logístico y atención al cliente. Aspiramos a ampliar nuestra cobertura a nuevas provincias y a que nuestros clientes reciban la misma calidad de atención desde cualquiera de nuestras sedes.
 
-
 ## 🗂️ PRODUCTOS
 
 Nuestros productos son herramientas y documentos de seguimiento que entregamos a las empresas clientes.
@@ -55,8 +54,6 @@ Nuestros productos son herramientas y documentos de seguimiento que entregamos a
 | **Ficha de seguimiento de pedido** | Un registro digital con el número del pedido, su estado, la última actualización y la próxima gestión. | Permite responder dónde se encuentra una entrega y qué acción está pendiente. |
 | **Reporte de operación** | Un informe periódico de entregas completadas, retrasos, reclamaciones y tiempos de respuesta. | Ayuda al comercio a detectar problemas frecuentes y decidir qué corregir. |
 | **Expediente de incidencia** | El historial de un caso con el motivo de la reclamación, las gestiones realizadas y el resultado. | Permite retomar una solicitud sin pedir al cliente que explique nuevamente lo ocurrido. |
-
-<br><br><br>
 
 ## 🤝 SERVICIOS
 
@@ -68,7 +65,6 @@ Nuestros productos son herramientas y documentos de seguimiento que entregamos a
 | **Gestión de reclamaciones y devoluciones** | Investigamos la incidencia, coordinamos con el comercio la solución autorizada y confirmamos el resultado con el cliente. |
 | **Análisis de la operación** | Revisamos los reportes con el comercio para identificar causas de retrasos, consultas repetidas y oportunidades de mejora. |
 
-<br><br><br>
 
 ## 📍 SEDES Y FUNCIONES
 
@@ -78,8 +74,6 @@ Nuestros productos son herramientas y documentos de seguimiento que entregamos a
 | **Santiago · Sucursal regional** | Atiende a comercios y clientes de la región norte. Su centro de atención da seguimiento a pedidos y reclamaciones en coordinación con la sede central. |
 | **La Romana · Sucursal regional** | Ofrece atención comercial y seguimiento local en la región este. Su personal de oficina, ventas y TI canaliza hacia la sede central los casos que requieren apoyo adicional. |
 
-<br><br><br>
-
 ## 💡 VALORES
 
 - **Responsabilidad.** Cada caso tiene una persona encargada de darle seguimiento hasta su cierre.
@@ -87,8 +81,6 @@ Nuestros productos son herramientas y documentos de seguimiento que entregamos a
 - **Confidencialidad.** Limitamos el acceso a los datos de contacto, direcciones e historiales al personal que los necesita para atender la solicitud.
 - **Colaboración.** Compartimos el historial de cada caso entre las áreas autorizadas para que otra sede pueda continuar la atención.
 - **Mejora continua.** Utilizamos los resultados de la operación para corregir problemas que se repiten.
-
-<br><br><br>
 
 ## 🌐 RELACIÓN CON EL PROYECTO DE RED
 
