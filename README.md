@@ -83,6 +83,8 @@ La red empresarial permite que las tres oficinas trabajen como una sola operaci�
 El proyecto contempla 3,400 puestos de trabajo, incluidos 1,400 agentes del centro de atención. El direccionamiento admite un crecimiento del 40 % en cinco años, hasta llegar a 4,760 puestos. Así, NLS puede planificar la incorporación de personal y la expansión de sus oficinas por etapas.
 
 
+
+
 ## 📂DOCUMENTACION DEL PROYECTO
 
 | Apartado | Contenido |
