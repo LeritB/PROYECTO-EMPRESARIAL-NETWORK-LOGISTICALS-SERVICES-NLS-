@@ -23,6 +23,7 @@ En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresaria
 | Apartado | Contenido |
 |---|---|
 | 👥 [ROLES](./ROLES.md) | Responsabilidades de los integrantes del equipo y módulos que lideran en el proyecto. |
+| 🗓️ [CEREMONIAS](./CEREMONIAS/) | Reuniones Scrum del proyecto, su frecuencia, duración y evidencias previstas. |
 | 📅 [SPRINTS](./SPRINTS.md) | Itinerario a lo largo del proyecto. |
 | 🗺️ [TOPOLOGIA DE LA RED](./Topologia%20de%20la%20red.md) | Diseño en PNETLab, segmentación por áreas y plano físico de las tres sedes. |
 | 🖧 [INVENTARIO](./Inventario.md) | Dispositivos por sede y edificio, con su función y memoria asignada. |
