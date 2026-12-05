@@ -6,4 +6,4 @@ Desde **R1_HQ** se pueden seguir dos caminos hacia la red interna, uno por **R2_
 
 En la parte inferior, **SW1-HQ** conecta el puesto del centro de atención a la **VLAN 10**, **SW2-HQ** conecta el de Ventas a la **VLAN 20** y **SW3-HQ** conecta el de TI a la **VLAN 50**. Cada switch de acceso tiene un enlace troncal hacia cada switch multicapa.
 
-![Esquema lógico de Santo Domingo](../../IMAGENES/ESQUEMA%20LOGICO.png)
+![Esquema lógico de Santo Domingo](../../imagenes/ESQUEMA%20LOGICO.png)
