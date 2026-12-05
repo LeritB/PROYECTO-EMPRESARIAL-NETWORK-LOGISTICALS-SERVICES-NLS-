@@ -2,6 +2,8 @@
 
 Itinerario de trabajo de NLS, desde la organización del equipo hasta la entrega de la red empresarial multisede.
 
+| Fecha | Trabajos – Sprints |
+| --- | --- |
 | **Mar 1 · Sprint 0** | Organizamos las ideas principales del proyecto y acordamos cómo trabajaríamos en equipo. Con los roles definidos, dividimos las tareas y establecimos el orden de trabajo: diseñar la topología, configurar los equipos y documentar las pruebas. |
 | **Mié 2 · Sprint 1** | Empezamos a desarrollar la topología en PNETLab y a representar en un plano las sedes de Santo Domingo, Santiago y La Romana. Para dimensionar la red y preparar el presupuesto inicial, tomamos en cuenta los puestos por departamento, las necesidades del centro de atención y el crecimiento previsto del 40 % en cinco años. |
 | **Jue 3 · Sprint 2** | Comenzamos la configuración por sede. Asignamos nombres a los routers y switches y configuramos el acceso por consola. A partir de la tabla VLSM, empezamos a trabajar las direcciones de las interfaces, las VLAN de los departamentos y sus puertas de enlace. |
