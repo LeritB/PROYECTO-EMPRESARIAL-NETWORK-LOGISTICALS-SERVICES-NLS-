@@ -111,7 +111,7 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 | N.º | Documento | Qué encontrarás |
 | :---: | --- | --- |
 | 01 | [DIRECCIONAMIENTO IPv4 y VLSM](./Direccionamiento-VLSM.md) | Subredes por sede y departamento, puertas de enlace, enlaces punto a punto y cálculo del 40 % de crecimiento a cinco años. |
-| 02 | [ESQUEMAS LÓGICOS](./ESQUEMAS/) | Diagramas de red organizados por sede. Muestran cómo se conectan los routers, switches y servidores, con sus interfaces, enlaces troncales y VLAN. |
+| 02 | [ESQUEMAS LÓGICOS](./ESQUEMAS%20LOGICOS/) | Diagramas de red por sede con los dispositivos, sus interfaces, los enlaces troncales y las VLAN. |
 | 03 | [VLAN Y ENLACES TRONCALES](./docs/02-vlan-y-troncales.md) | Tabla de VLAN, asignación de puertos de acceso, VLAN de gestión y VLAN permitidas en cada troncal 802.1Q. |
 | 04 | [ETHERCHANNEL Y RAPID PVST+](./docs/03-etherchannel-y-stp.md) | Enlaces agrupados con LACP, elección del switch raíz por VLAN y caminos alternativos ante la caída de un enlace. |
 | 05 | [GATEWAYS Y ENRUTAMIENTO ENTRE VLAN](./docs/04-gateways.md) | HSRPv2 en Santo Domingo y Santiago, reparto del rol activo entre switches y subinterfaces del router en La Romana. |
