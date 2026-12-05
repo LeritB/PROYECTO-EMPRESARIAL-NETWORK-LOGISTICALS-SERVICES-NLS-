@@ -1,4 +1,4 @@
-# 🗺️ Topología general de Santo Domingo · HQ
+# 🗺️ TOPOLOGIA LOGICA · HQ
 
 En la parte superior del esquema aparecen los tres servidores conectados al router de borde **R1_HQ**. **docker45** asigna direcciones IP mediante DHCP, **docker46** reúne los servicios de DNS, web y correo, y **docker47** gestiona la autenticación con FreeRADIUS.
 
