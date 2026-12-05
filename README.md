@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Proyecto final de Conmutación y Enrutamiento</strong> · TI-203</p>
 
-<br>
+<br><br><br>
 
 ## INTEGRANTES DEL GRUPO
 
@@ -15,13 +15,13 @@
 | ![](https://api.iconify.design/mdi/account.svg?color=%238F7365&width=20) Ricardo Emil Del Orbe | 2025-2666 |
 | ![](https://api.iconify.design/mdi/account.svg?color=%23D9AAA0&width=20) Lindsey Perdomo | 2025-0690 |
 
-<br>
+<br><br><br>
 
 ## DESCRIPCIÓN GENERAL
 
 En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresarial de **NLS**, que conectará la sede central de Santo Domingo con las sucursales de Santiago y La Romana. La red dará soporte a los departamentos de cada sede, a las llamadas del centro de atención y a los servicios de la empresa. El diseño contempla enlaces redundantes y un crecimiento del **40 % en cinco años**.
 
-<br>
+<br><br><br>
 
 # 🏢 PERFIL EMPRESARIAL DE NLS
 
@@ -31,7 +31,7 @@ NETWORK LOGISITCAL SERVICES (NLS) es una empresa dominicana dedicada a la coordi
 
 Nuestra sede central se encuentra en Santo Domingo y contamos con sucursales en Santiago y La Romana. Las tres sedes trabajan de forma coordinada para que un cliente pueda continuar su solicitud con el mismo número de caso, independientemente de la oficina que lo atienda.
 
-<br>
+<br><br><br>
 
 ## 📦 ¿A QUÉ NOS DEDICAMOS?
 
@@ -39,19 +39,19 @@ Nuestro trabajo comienza cuando una empresa nos confía el seguimiento de un ped
 
 Por ejemplo, si una tienda de Santiago despacha un pedido y el comprador informa que recibió un artículo incompleto, el centro de atención abre un caso. El agente verifica qué se despachó, coordina una solución con la tienda y llama al comprador para confirmar que recibió lo pendiente. El comercio puede consultar cómo se resolvió el caso y cuánto tiempo tomó.
 
-<br>
+<br><br><br>
 
 ## 🎯 MISIÓN
 
 Ayudar a los comercios y distribuidores de la República Dominicana a coordinar sus entregas y atender a sus clientes. Nuestro compromiso es que cada persona pueda saber qué ocurrió con su pedido, quién está atendiendo su solicitud y cuál es el siguiente paso.
 
-<br>
+<br><br><br>
 
 ## 🔭 VISIÓN
 
 Ser un referente en la República Dominicana en seguimiento logístico y atención al cliente. Aspiramos a ampliar nuestra cobertura a nuevas provincias y a que nuestros clientes reciban la misma calidad de atención desde cualquiera de nuestras sedes.
 
-<br>
+<br><br><br>
 
 ## 🗂️ PRODUCTOS
 
@@ -63,7 +63,7 @@ Nuestros productos son herramientas y documentos de seguimiento que entregamos a
 | **Reporte de operación** | Un informe periódico de entregas completadas, retrasos, reclamaciones y tiempos de respuesta. | Ayuda al comercio a detectar problemas frecuentes y decidir qué corregir. |
 | **Expediente de incidencia** | El historial de un caso con el motivo de la reclamación, las gestiones realizadas y el resultado. | Permite retomar una solicitud sin pedir al cliente que explique nuevamente lo ocurrido. |
 
-<br>
+<br><br><br>
 
 ## 🤝 SERVICIOS
 
@@ -75,7 +75,7 @@ Nuestros productos son herramientas y documentos de seguimiento que entregamos a
 | **Gestión de reclamaciones y devoluciones** | Investigamos la incidencia, coordinamos con el comercio la solución autorizada y confirmamos el resultado con el cliente. |
 | **Análisis de la operación** | Revisamos los reportes con el comercio para identificar causas de retrasos, consultas repetidas y oportunidades de mejora. |
 
-<br>
+<br><br><br>
 
 ## 📍 SEDES Y FUNCIONES
 
@@ -85,7 +85,7 @@ Nuestros productos son herramientas y documentos de seguimiento que entregamos a
 | **Santiago · Sucursal regional** | Atiende a comercios y clientes de la región norte. Su centro de atención da seguimiento a pedidos y reclamaciones en coordinación con la sede central. |
 | **La Romana · Sucursal regional** | Ofrece atención comercial y seguimiento local en la región este. Su personal de oficina, ventas y TI canaliza hacia la sede central los casos que requieren apoyo adicional. |
 
-<br>
+<br><br><br>
 
 ## 💡 VALORES
 
@@ -95,7 +95,7 @@ Nuestros productos son herramientas y documentos de seguimiento que entregamos a
 - **Colaboración.** Compartimos el historial de cada caso entre las áreas autorizadas para que otra sede pueda continuar la atención.
 - **Mejora continua.** Utilizamos los resultados de la operación para corregir problemas que se repiten.
 
-<br>
+<br><br><br>
 
 ## 🌐 RELACIÓN CON EL PROYECTO DE RED
 
@@ -103,7 +103,7 @@ La red empresarial permite que las tres oficinas trabajen como una sola operaci�
 
 El proyecto contempla 3,400 puestos de trabajo, incluidos 1,400 agentes del centro de atención. El direccionamiento admite un crecimiento del 40 % en cinco años, hasta llegar a 4,760 puestos. Así, NLS puede planificar la incorporación de personal y la expansión de sus oficinas por etapas.
 
-<br>
+<br><br><br>
 
 ## 📂 DOCUMENTACIÓN DEL PROYECTO
 
@@ -117,7 +117,7 @@ El proyecto contempla 3,400 puestos de trabajo, incluidos 1,400 agentes del cent
 | 💰 [PRESUPUESTO GENERAL](./Presupuesto%20General.md) | Costos de equipos, mobiliario, instalaciones e implementación. |
 | 🖼️ [IMÁGENES DEL PROYECTO](./imagenes/) | Planos de la red e imágenes del equipamiento presupuestado. |
 
-<br>
+<br><br><br>
 
 ## 📚 ESPECIFICACIONES PRÁCTICAS Y DOCUMENTACIÓN POR TEMA
 
@@ -140,7 +140,7 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 | 13 | [PRUEBAS Y EVIDENCIAS](./docs/13-pruebas-y-evidencias.md) | Qué se probó, desde qué equipo, qué resultado se esperaba y qué se observó. Incluye conectividad, redundancia, VPN y permisos de acceso. |
 | 14 | [INCIDENCIAS Y SOLUCIONES](./docs/14-incidencias-y-soluciones.md) | Síntoma de cada falla, diagnóstico, corrección aplicada y prueba que confirmó la recuperación del servicio. |
 
-<br>
+<br><br><br>
 
 ## 🗃️ ARCHIVOS DEL PROYECTO
 
