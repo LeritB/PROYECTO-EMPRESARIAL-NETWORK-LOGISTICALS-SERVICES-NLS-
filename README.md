@@ -26,6 +26,7 @@ En este proyecto diseñaremos e implementaremos en **PNETLab** la red empresaria
 | 🖧 [INVENTARIO](./Inventario.md) | Dispositivos por sede y edificio, con su función y memoria asignada. |
 | 💰 [PRESUPUESTO GENERAL](./Presupuesto%20General.md) | Costos de equipos, mobiliario, instalaciones e implementación. |
 | 🖼️ [IMAGENES DEL PROYECTO](./imagenes/) | Planos de la red e imágenes del equipamiento presupuestado. |
+| 📅 [SPRINTS](./SPRINTS.md) | Itinerario a lo largo del proyecto. |
 
 ## 📚 ESPECIFICACIONES PRACTICAS Y DOCUMENTACIÓN POR TEMA
 
