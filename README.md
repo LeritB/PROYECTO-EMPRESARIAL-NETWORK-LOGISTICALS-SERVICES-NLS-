@@ -31,27 +31,20 @@ NETWORK LOGISITCAL SERVICES (NLS) es una empresa dominicana dedicada a la coordi
 
 Nuestra sede central se encuentra en Santo Domingo y contamos con sucursales en Santiago y La Romana. Las tres sedes trabajan de forma coordinada para que un cliente pueda continuar su solicitud con el mismo número de caso, independientemente de la oficina que lo atienda.
 
-<br><br><br>
-
 ## 📦 ¿A QUÉ NOS DEDICAMOS?
 
 Nuestro trabajo comienza cuando una empresa nos confía el seguimiento de un pedido. Registramos la solicitud, coordinamos los detalles con el comercio y el transportista, y comunicamos al destinatario los cambios que afecten su entrega. Si ocurre una incidencia, asignamos una persona responsable y damos seguimiento hasta confirmar el resultado.
 
 Por ejemplo, si una tienda de Santiago despacha un pedido y el comprador informa que recibió un artículo incompleto, el centro de atención abre un caso. El agente verifica qué se despachó, coordina una solución con la tienda y llama al comprador para confirmar que recibió lo pendiente. El comercio puede consultar cómo se resolvió el caso y cuánto tiempo tomó.
 
-<br><br><br>
-
 ## 🎯 MISIÓN
 
 Ayudar a los comercios y distribuidores de la República Dominicana a coordinar sus entregas y atender a sus clientes. Nuestro compromiso es que cada persona pueda saber qué ocurrió con su pedido, quién está atendiendo su solicitud y cuál es el siguiente paso.
-
-<br><br><br>
 
 ## 🔭 VISIÓN
 
 Ser un referente en la República Dominicana en seguimiento logístico y atención al cliente. Aspiramos a ampliar nuestra cobertura a nuevas provincias y a que nuestros clientes reciban la misma calidad de atención desde cualquiera de nuestras sedes.
 
-<br><br><br>
 
 ## 🗂️ PRODUCTOS
 
