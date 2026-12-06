@@ -372,17 +372,4 @@ end
 ```
 
 <details>
-<summary>Fuente y notas del compañero</summary>
 
-Archivo de origen: `01-HQ/DSW1-HQ/01-BASE-RECONSTRUIDA.txt`.
-
-```text
-! DSW1-HQ
-! ESTADO: RECONSTRUIDO DEL REGISTRO; NO ES UNA EXPORTACION RUNNING-CONFIG
-! Leer 00-LEEME.txt. Aplicar por bloques y detenerse ante el primer error.
-! Puertos HQ segun mapa documentado; cotejar con show cdp neighbors antes de reconstruir.
-! No incluye claves RSA privadas, MAC sticky aprendidas ni datos dinamicos.
-! Generar RSA solo si faltan: archivo 02. Guardar despues de comprobar: archivo 90.
-```
-
-</details>
