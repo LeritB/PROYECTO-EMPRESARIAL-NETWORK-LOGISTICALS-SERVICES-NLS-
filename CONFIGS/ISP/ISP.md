@@ -2,8 +2,6 @@
 
 **Ubicación:** Proveedor de Internet (ISP)
 
-Copia los bloques en orden en la misma sesión de consola.
-
 ## Identificación del equipo
 
 ```text
@@ -54,20 +52,3 @@ interface Loopback0
 exit
 end
 ```
-
-<details>
-<summary>Fuente y notas del compañero</summary>
-
-Archivo de origen: `04-ISP/ISP/01-BASE-RECONSTRUIDA.txt`.
-
-```text
-! ISP
-! ESTADO: RECONSTRUIDO DEL REGISTRO; NO ES UNA EXPORTACION RUNNING-CONFIG
-! Leer 00-LEEME.txt. Aplicar por bloques y detenerse ante el primer error.
-```
-
-</details>
-
-## Próxima configuración
-
-<!-- Añade aquí el siguiente apartado y sus comandos. -->
