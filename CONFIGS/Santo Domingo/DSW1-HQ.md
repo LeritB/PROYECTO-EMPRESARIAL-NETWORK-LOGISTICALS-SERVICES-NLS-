@@ -2,7 +2,6 @@
 
 **Ubicación:** Santo Domingo · Sede central (HQ)
 
-Copia los bloques en orden en la misma sesión de consola. Sustituye los marcadores de contraseña por las claves del laboratorio antes de pegar los comandos.
 
 ## Identificación del equipo
 
@@ -387,7 +386,3 @@ Archivo de origen: `01-HQ/DSW1-HQ/01-BASE-RECONSTRUIDA.txt`.
 ```
 
 </details>
-
-## Próxima configuración
-
-<!-- Añade aquí el siguiente apartado y sus comandos. -->
