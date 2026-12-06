@@ -1,7 +1,5 @@
 # 🏷️ VLAN, VTP y enlaces troncales
 
-[⬅️ Volver al README](../README.md)
-
 Cada sede reutiliza identificadores de VLAN en subredes propias. Por ejemplo, la VLAN 10 corresponde al call center en Santo Domingo y Santiago, y a la oficina general en La Romana.
 
 ## Santo Domingo · HQ
