@@ -1,11 +1,5 @@
 # ISP
 
-Fuente del compañero · `04-ISP/ISP/01-BASE-RECONSTRUIDA.txt`
-
-```text
-! ISP
-! ESTADO: RECONSTRUIDO DEL REGISTRO; NO ES UNA EXPORTACION RUNNING-CONFIG
-! Leer 00-LEEME.txt. Aplicar por bloques y detenerse ante el primer error.
 enable
 configure terminal
 hostname ISP
