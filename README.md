@@ -12,6 +12,7 @@
 | ![](https://api.iconify.design/mdi/account.svg?color=%23A86A50&width=20) Denzel Morla Rivas | 2025-2675 |
 | ![](https://api.iconify.design/mdi/account.svg?color=%23E2CBA8&width=20) Marcos Antonio Martínez | 2025-0855 |
 | ![](https://api.iconify.design/mdi/account.svg?color=%238F7365&width=20) Ricardo Emil Del Orbe | 2025-2666 |
+| ![](https://api.iconify.design/mdi/account.svg?color=%238F7365&width=20) Jasiel Sanchez| 2025-2164 |
 
 <br><br><br>
 
