@@ -2,7 +2,6 @@
 
 **Ubicación:** Santo Domingo · Sede central (HQ)
 
-Copia los bloques en orden en la misma sesión de consola. Sustituye los marcadores de contraseña por las claves del laboratorio antes de pegar los comandos.
 
 ## Identificación del equipo
 
@@ -365,23 +364,3 @@ line vty 0 4
 exit
 end
 ```
-
-<details>
-<summary>Fuente y notas del compañero</summary>
-
-Archivo de origen: `01-HQ/DSW2-HQ/01-BASE-RECONSTRUIDA.txt`.
-
-```text
-! DSW2-HQ
-! ESTADO: RECONSTRUIDO DEL REGISTRO; NO ES UNA EXPORTACION RUNNING-CONFIG
-! Leer 00-LEEME.txt. Aplicar por bloques y detenerse ante el primer error.
-! Puertos HQ segun mapa documentado; cotejar con show cdp neighbors antes de reconstruir.
-! No incluye claves RSA privadas, MAC sticky aprendidas ni datos dinamicos.
-! Generar RSA solo si faltan: archivo 02. Guardar despues de comprobar: archivo 90.
-```
-
-</details>
-
-## Próxima configuración
-
-<!-- Añade aquí el siguiente apartado y sus comandos. -->
