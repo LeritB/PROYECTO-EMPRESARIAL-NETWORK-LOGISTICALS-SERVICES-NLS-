@@ -2,8 +2,6 @@
 
 **Ubicación:** La Romana
 
-Copia los bloques en orden en la misma sesión de consola. Sustituye los marcadores de contraseña por las claves del laboratorio antes de pegar los comandos.
-
 ## Identificación del equipo
 
 ```text
@@ -186,23 +184,3 @@ line vty 0 4
 exit
 end
 ```
-
-<details>
-<summary>Fuente y notas del compañero</summary>
-
-Archivo de origen: `03-LA-ROMANA/R-ROMANA/01-BASE-RECONSTRUIDA.txt`.
-
-```text
-! R-ROMANA
-! ESTADO: RECONSTRUIDO DEL REGISTRO; NO ES UNA EXPORTACION RUNNING-CONFIG
-! Leer 00-LEEME.txt. Aplicar por bloques y detenerse ante el primer error.
-! 
-! No incluye claves RSA privadas, MAC sticky aprendidas ni datos dinamicos.
-! Generar RSA solo si faltan: archivo 02. Guardar despues de comprobar: archivo 90.
-```
-
-</details>
-
-## Próxima configuración
-
-<!-- Añade aquí el siguiente apartado y sus comandos. -->
