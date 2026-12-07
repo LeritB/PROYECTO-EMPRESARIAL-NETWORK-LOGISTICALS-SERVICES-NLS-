@@ -1,7 +1,5 @@
 # 07 · Internet y traducción de direcciones
 
-[← Volver al README](../README.md)
-
 El ISP representa Internet con la loopback **8.8.8.8/32**. Cada router de borde tiene una ruta por defecto hacia el extremo ISP de su /30.
 
 | Sede | Red WAN | IP del borde · e0/2 | Siguiente salto ISP |
