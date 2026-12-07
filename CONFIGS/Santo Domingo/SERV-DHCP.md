@@ -1,7 +1,5 @@
 # SERV-DHCP
 
-eth1 · 172.16.29.34/30 · siguiente salto interno 172.16.29.33. Se observaron concesiones en HQ. Los rangos de esta plantilla quedan pendientes de cotejo con el archivo activo.
-
 ## dhcpd.conf
 
 ```text
