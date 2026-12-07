@@ -1,7 +1,5 @@
 # 04 · EtherChannel y Rapid PVST+
 
-[← Volver al README](../README.md)
-
 Cada pareja de distribución agrupa sus enlaces físicos en **Port-channel1** mediante LACP en modo activo. Rapid PVST+ trata Po1 como un único enlace lógico. La prioridad base más baja favorece la elección del switch raíz para cada VLAN.
 
 | Sede | Multicapa | Miembros de Po1 | VLAN → prioridad base STP |
