@@ -1,4 +1,6 @@
 ![Red Empresarial Multisede de NLS](./imagenes/banner-nls-animado.gif)
+<h2 align="center">PROYECTO FINAL</h2>
+<p align="center"><strong>Conmutación y Enrutamiento</strong></p>
 
 <br><br><br>
 
