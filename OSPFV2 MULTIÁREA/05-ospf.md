@@ -1,7 +1,5 @@
 # 06 · OSPFv2 multiárea
 
-[← Volver al README](../README.md)
-
 El proceso OSPF 1 utiliza el área 0 en el núcleo de HQ y en ambos túneles, el área 1 en Santiago y el área 2 en La Romana. Los enlaces públicos quedan fuera del proceso. En Santiago y La Romana se configura autenticación por resumen de mensaje para el área local. Los túneles también tienen autenticación OSPF.
 
 | Equipo | Router ID | Interfaces habilitadas para vecinos |
