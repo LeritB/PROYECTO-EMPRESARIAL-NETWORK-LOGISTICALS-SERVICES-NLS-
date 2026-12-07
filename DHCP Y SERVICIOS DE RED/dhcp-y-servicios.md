@@ -1,6 +1,6 @@
-# 10 · DHCP y servicios de red
+# · DHCP y servicios de red
 
-[← Volver al README](../README.md)
+
 
 En **Santo Domingo**, los multicapa reenvían las solicitudes DHCP de las VLAN 10, 15, 20, 30, 40 y 50 al servidor 172.16.29.34. La configuración interna de sus pools y exclusiones reside en el servidor. En **Santiago**, SW-MULTICAPA-STI-1 aloja los pools. En **La Romana**, R-ROMANA presta DHCP y los dos multicapa usan como helper la IP del router en su enlace, 172.16.65.177 o 172.16.65.181, respectivamente.
 
