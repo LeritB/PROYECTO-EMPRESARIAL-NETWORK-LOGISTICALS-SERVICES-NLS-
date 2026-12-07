@@ -112,13 +112,13 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 | 01 | [DIRECCIONAMIENTO IPv4 y VLSM](./Direccionamiento-VLSM.md) | Subredes por sede y departamento, puertas de enlace, enlaces punto a punto y cálculo del 40 % de crecimiento a cinco años. |
 | 02 | [ESQUEMAS LÓGICOS](./ESQUEMAS%20LOGICOS/) | Diagramas de red por sede con los dispositivos, sus interfaces, los enlaces troncales y las VLAN. |
 | 03 | [VLAN Y ENLACES TRONCALES](./VLANS%20Y%20TRONCALES.md) | Tabla de VLAN, asignación de puertos de acceso, VLAN de gestión y VLAN permitidas en cada troncal 802.1Q. |
-| 04 | [ETHERCHANNEL Y RAPID PVST+](./docs/03-etherchannel-y-stp.md) | Enlaces agrupados con LACP, elección del switch raíz por VLAN y caminos alternativos ante la caída de un enlace. |
-| 05 | [GATEWAYS Y ENRUTAMIENTO ENTRE VLAN](./docs/04-gateways.md) | HSRPv2 en Santo Domingo y Santiago, reparto del rol activo entre switches y subinterfaces del router en La Romana. |
-| 06 | [OSPFv2 MULTIÁREA](./docs/05-ospf.md) | Áreas por sede, vecinos OSPF, interfaces pasivas, autenticación y propagación de la ruta por defecto desde HQ. |
-| 07 | [INTERNET Y TRADUCCIÓN DE DIRECCIONES](./docs/06-internet-y-nat.md) | Conexión con el ISP, PAT en cada sede, NAT estática del servidor web y prueba de alcance a `8.8.8.8`. |
-| 08 | [WAN SEGURA ENTRE REDES](./docs/07-wan-y-vpn.md) | Elección de la solución WAN, túneles GRE sobre IPsec desde HQ hacia las sucursales y verificación del tráfico cifrado. |
-| 09 | [SEGURIDAD Y CONTROL DE ACCESO](./docs/08-seguridad-y-acl.md) | Matriz de permisos, ACL por origen y destino, acceso administrativo por SSH y RADIUS, y protecciones de capa 2. |
-| 10 | [DHCP Y SERVICIOS DE RED](./docs/09-dhcp-y-servicios.md) | Pools, exclusiones y relay DHCP. Ubicación y función de los servicios DNS, web, correo y NFS/RADIUS. |
+| 04 | [ETHERCHANNEL Y RAPID PVST+](./ETHERCHANNEL%20Y%20RAPID%20PVST%2B.md) | Enlaces agrupados con LACP, prioridad del switch raíz por VLAN y caminos alternativos ante fallos. |
+| 05 | [GATEWAYS Y ENRUTAMIENTO ENTRE VLAN](./GATEWAYS%20Y%20ENRUTAMIENTO%20ENTRE%20VLAN.md) | Puertas de enlace HSRPv2 y reparto del rol activo entre los switches multicapa de las tres sedes. |
+| 06 | [OSPFV2 MULTIÁREA](./OSPFV2%20MULTI%C3%81REA.md) | Áreas OSPF, vecinos esperados, interfaces pasivas, autenticación y anuncio pendiente de la ruta por defecto desde HQ. |
+| 07 | [INTERNET Y TRADUCCIÓN DE DIRECCIONES](./INTERNET%20Y%20TRADUCCI%C3%93N%20DE%20DIRECCIONES.md) | Enlaces al ISP, prueba de alcance a 8.8.8.8 y configuración pendiente de PAT y NAT estática. |
+| 08 | [WAN SEGURA ENTRE REDES](./WAN%20SEGURA%20ENTRE%20REDES.md) | Túneles GRE sobre IPsec desde Santo Domingo hacia Santiago y La Romana, y pasos para verificar el cifrado. |
+| 09 | [SEGURIDAD Y CONTROL DE ACCESO](./SEGURIDAD%20Y%20CONTROL%20DE%20ACCESO.md) | Permisos por sede, filtros ACL, acceso por SSH, RADIUS en HQ y protección de los puertos de acceso. |
+| 10 | [DHCP Y SERVICIOS DE RED](./DHCP%20Y%20SERVICIOS%20DE%20RED.md) | Relay DHCP en HQ, pools y exclusiones en las sucursales, y ubicación de los servicios DNS, web, correo y RADIUS. |
 | 11 | [VOZ Y CALIDAD DE SERVICIO](./docs/10-voz-y-qos.md) | Tráfico del call center, marcado DSCP EF y política de prioridad para llamadas cuando el enlace está ocupado. |
 | 12 | [MONITOREO Y RESPALDOS](./docs/11-monitoreo-y-respaldos.md) | Descubrimiento de vecinos, sincronización con NTP, registro de eventos con Syslog, monitoreo con SNMP y copias en TFTP. |
 | 13 | [AUTOMATIZACIÓN Y VIRTUALIZACIÓN](./docs/12-automatizacion-y-virtualizacion.md) | Tarea de consulta o respaldo de equipos, salida de su ejecución y propuesta de máquinas virtuales para el centro de datos. |
