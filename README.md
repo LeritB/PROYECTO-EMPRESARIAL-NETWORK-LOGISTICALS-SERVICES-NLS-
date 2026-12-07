@@ -1,4 +1,4 @@
-![NLS · Red Empresarial Multisede · Santo Domingo, Santiago y La Romana](./IMAGENES/banner-nls-animado.gif)
+![Red Empresarial Multisede de NLS](./imagenes/banner-nls-animado.gif)
 
 <br><br><br>
 
