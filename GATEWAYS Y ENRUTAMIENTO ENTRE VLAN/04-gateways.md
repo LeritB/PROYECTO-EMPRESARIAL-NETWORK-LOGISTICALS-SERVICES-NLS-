@@ -1,7 +1,5 @@
 # 05 · Gateways y enrutamiento entre VLAN
 
-[← Volver al README](../README.md)
-
 Los dos switches multicapa de **cada sede**, incluida La Romana, disponen de interfaces VLAN (SVI). Los clientes utilizan la IP virtual HSRP como gateway. Los multicapa enrutan entre VLAN y los routers de borde enlazan con la WAN. La última columna identifica el activo preferido por prioridad.
 
 | Sede | VLAN | IP virtual | IP multicapa 1 | IP multicapa 2 | Activo preferido |
