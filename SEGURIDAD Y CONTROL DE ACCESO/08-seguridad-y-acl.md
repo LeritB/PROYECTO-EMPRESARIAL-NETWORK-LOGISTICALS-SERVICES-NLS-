@@ -1,6 +1,4 @@
-# 09 · Seguridad y control de acceso
-
-[← Volver al README](../README.md)
+#  Seguridad y control de acceso
 
 ## Acceso administrativo
 
@@ -33,7 +31,4 @@ show ip interface
 show port-security interface Ethernet0/2
 show ip ssh
 ```
-
-Probar SSH desde un origen permitido y otro restringido y contrastar los contadores de la ACL.
-
 [Consultar los running-configs por sede](../RUNNINGS%20CONFIGS/)
