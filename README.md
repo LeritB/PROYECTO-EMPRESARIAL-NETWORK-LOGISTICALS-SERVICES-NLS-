@@ -1,4 +1,4 @@
-![NLS · Red empresarial multisede](./imagenes/portada-nls.gif)
+![NLS · Red Empresarial Multisede · Santo Domingo, Santiago y La Romana](./IMAGENES/banner-nls-animado.gif)
 
 <p align="center"><strong>Proyecto final de Conmutación y Enrutamiento</strong> · TI-203</p>
 
