@@ -1,7 +1,5 @@
 ## 🖧 INVENTARIO Y ESPECIFICACIONES DE LOS DISPOSITIVOS
 
-## 🖧 INVENTARIO Y ESPECIFICACIONES DE LOS DISPOSITIVOS
-
 La topología de NLS en **PNETLab** cuenta con **31 dispositivos** distribuidos entre el proveedor de Internet y las tres sedes. El laboratorio incluye **19 equipos de red IOL**, **9 estaciones VPCS** y **3 servidores** ubicados en el centro de datos de Santo Domingo.
 
 La memoria se expresa en **GB de RAM por nodo**. El router del ISP y los tres routers de borde WAN tienen **512 GB cada uno**. Los demás equipos, incluidos los tres servidores del centro de datos, tienen **256 GB cada uno**.
