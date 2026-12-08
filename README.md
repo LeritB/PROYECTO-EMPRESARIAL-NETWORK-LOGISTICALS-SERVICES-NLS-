@@ -122,8 +122,7 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 | 11 | [VOZ Y CALIDAD DE SERVICIO](./docs/10-voz-y-qos.md) | Tráfico del call center, marcado DSCP EF y política de prioridad para llamadas cuando el enlace está ocupado. |
 | 12 | [MONITOREO Y RESPALDOS](./docs/11-monitoreo-y-respaldos.md) | Descubrimiento de vecinos, sincronización con NTP, registro de eventos con Syslog, monitoreo con SNMP y copias en TFTP. |
 | 13 | [AUTOMATIZACIÓN Y VIRTUALIZACIÓN](./AUTOMATIZACION%20Y%20VIRTUALIZACION/Script%20Python.md) | Descripción del script de respaldo por SSH, los 18 equipos de las tres sedes y los archivos que genera. |
-| 14 | [PRUEBAS Y EVIDENCIAS](./docs/13-pruebas-y-evidencias.md) | Qué se probó, desde qué equipo, qué resultado se esperaba y qué se observó. Incluye conectividad, redundancia, VPN y permisos de acceso. |
-| 15 | [INCIDENCIAS Y SOLUCIONES](./docs/14-incidencias-y-soluciones.md) | Síntoma de cada falla, diagnóstico, corrección aplicada y prueba que confirmó la recuperación del servicio. |
+| 14 | [INCIDENCIAS Y SOLUCIONES](./docs/14-incidencias-y-soluciones.md) | Síntoma de cada falla, diagnóstico, corrección aplicada y prueba que confirmó la recuperación del servicio. |
 
 <br><br><br>
 
