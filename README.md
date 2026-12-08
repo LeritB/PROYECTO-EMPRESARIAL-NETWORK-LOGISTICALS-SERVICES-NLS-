@@ -134,5 +134,5 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 | [CONFIGS/](https://github.com/LeritB/PROYECTO-EMPRESARIAL-NETWORK-LOGISTICALS-SERVICES-NLS-/tree/main/CONFIGS) | Configuraciones organizadas por sede y dispositivo para reproducir el laboratorio. |
 | [RUNNINGS CONFIGS/](./RUNNINGS%20CONFIGS/) | Configuración completa de cada router y switch, organizada por sede y dispositivo. |
 | [`SCRIPTS/`](./SCRIPTS/) | Código fuente de `respaldo_nls.py` e inventario de los 18 routers y switches de NLS para el respaldo por SSH. |
-| [`capturas/`](./capturas/) | Evidencias para localizar la captura correspondiente a cada resultado. |
+| [`CAPTURAS/`](./CAPTURAS/) | Capturas de pantalla que documentan los resultados de las pruebas de red. |
 
