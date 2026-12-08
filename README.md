@@ -135,4 +135,4 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 | [RUNNINGS CONFIGS/](./RUNNINGS%20CONFIGS/) | Configuración completa de cada router y switch, organizada por sede y dispositivo. |
 | [`automatizacion/`](./automatizacion/) | Script de Python o playbook de Ansible y ejemplo de su ejecución. |
 | [`capturas/`](./capturas/) | Evidencias organizadas por prueba para localizar la captura correspondiente a cada resultado. |
-| [`sprints/`](./sprints/) | Backlogs, actas, revisiones y avances del equipo durante cada sprint. |
+
