@@ -119,10 +119,10 @@ En esta sección reunimos la documentación técnica de la red empresarial de NL
 | 08 | [WAN SEGURA ENTRE REDES](./WAN%20SEGURA%20ENTRE%20REDES/) | Túneles GRE sobre IPsec entre las tres sedes y pasos para verificar el cifrado. |
 | 09 | [SEGURIDAD Y CONTROL DE ACCESO](./SEGURIDAD%20Y%20CONTROL%20DE%20ACCESO/) | Permisos por sede, filtros ACL, acceso por SSH, RADIUS en HQ y protección de los puertos de acceso. |
 | 10 | [DHCP Y SERVICIOS DE RED](./DHCP%20Y%20SERVICIOS%20DE%20RED/) | Relay DHCP en HQ, pools y exclusiones en las sucursales, y servicios alojados en la sede central. |
-| 11 | [VOZ Y CALIDAD DE SERVICIO](./docs/10-voz-y-qos.md) | Tráfico del call center, marcado DSCP EF y política de prioridad para llamadas cuando el enlace está ocupado. |
-| 12 | [MONITOREO Y RESPALDOS](./docs/11-monitoreo-y-respaldos.md) | Descubrimiento de vecinos, sincronización con NTP, registro de eventos con Syslog, monitoreo con SNMP y copias en TFTP. |
+| 11 | [VOZ Y CALIDAD DE SERVICIO](./VOZ%20Y%20CALIDAD%20DE%20SERVICIOS.md) | VLAN 15 de voz en Santo Domingo y Santiago, direccionamiento y tratamiento previsto para las llamadas cuando el enlace está congestionado. |
+| 12 | [MONITOREO Y RESPALDOS](./MONITOREO%20Y%20RESPALDOS.md) | Registro de eventos con Syslog, respaldo de configuraciones por SSH y estado de los servicios NTP, SNMP y TFTP. |
 | 13 | [AUTOMATIZACIÓN Y VIRTUALIZACIÓN](./AUTOMATIZACION%20Y%20VIRTUALIZACION/Script%20Python.md) | Descripción del script de respaldo por SSH, los 18 equipos de las tres sedes y los archivos que genera. |
-| 14 | [INCIDENCIAS Y SOLUCIONES](./docs/14-incidencias-y-soluciones.md) | Síntoma de cada falla, diagnóstico, corrección aplicada y prueba que confirmó la recuperación del servicio. |
+| 14 | [INCIDENCIAS Y SOLUCIONES](./INCIDENCIAS%20Y%20SOLUCIONES.md) | Incidencia DHCP de VPC3-HQ, corrección de la entrada MAC en SW3-HQ y cierre del proyecto sin incidencias abiertas. |
 
 <br><br><br>
 
