@@ -1,4 +1,3 @@
-"""Consulta y respalda IOS por SSH. Solo lectura; salida real creada al ejecutar."""
 import argparse, getpass, json, time
 from pathlib import Path
 import paramiko
